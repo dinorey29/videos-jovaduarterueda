@@ -42,3 +42,6 @@ Frases cortas, sin relleno; cada una deja una duda que contesta la siguiente.
 
 ## YouTube Shorts
 - Con cada video nuevo, añadir su título y descripción a `youtube.md` y enviárselos al dueño junto con el video.
+
+## Formato aprobado
+- El dueño aprobó el formato de `listos/islas-final.mp4` ("ese formato me encantó", 26-dic-2026). Es el modelo para todos los videos: usar `src/kit.tsx` y seguir la estructura de `src/Islas.tsx`, con escenas, personajes y objetos nuevos en cada video.
