@@ -1,0 +1,3 @@
+- Sin huesos ni articulaciones; aspira 3 L/s; guarda hasta 5,5 L; levanta un nacho sin romperlo: Schulz et al. 2021, J. R. Soc. Interface (Georgia Tech).
+- Mas de 700 libras (~318 kg): Scholastic Science World.
+- ~90.000 haces (estimacion a partir de una cria de elefante asiatico): Longren et al. 2023, Current Biology.

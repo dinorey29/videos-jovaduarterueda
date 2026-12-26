@@ -1,0 +1,6 @@
+- Bahamas 80 % < 1,5 m: NDC actualizada (UNFCCC, 2022) y perfil OMS/UNFCCC 2021
+- Kiribati ~2 m de media: WorldAtlas; compra en Fiyi 2014, motivo oficial seguridad alimentaria: RNZ. NO decir que fue para mudar a la población (el gobierno lo negó)
+- Marshall 40 % de edificios de Majuro: Banco Mundial, 29-10-2021
+- Maldivas 80 % < 1 m y Hulhumalé ~2 m: National Geographic / GCA
+- Tuvalu 2050: NASA Earth Observatory 153047; 8.750 inscritos, 280 plazas: Devpolicy 2025
+- El orden no es un ranking oficial
