@@ -18,3 +18,24 @@
 - Material real: solo dominio público, CC0, CC BY o CC BY-SA; guardar autor, licencia y enlace en `fuentes-X.md` y dar crédito en la publicación. No usar material de otros creadores.
 - "Pocas transiciones" sigue vigente: cortes directos entre imágenes, sin efectos repetidos.
 - Antes del render, revisar la hoja de fotogramas: si dos cuadros seguidos parecen iguales, cambiar uno.
+
+## Fórmula principal desde el 26-dic-2026: "la orca"
+Referencia elegida por el dueño: tiktok.com/@dateunshortxtra/video/7719325330594434310 (3,8 M de vistas, 110 s). Pidió que los próximos videos se vean así de animados. Copiar la fórmula, nunca su guion, personajes, dibujos ni logo. Si choca con lo de arriba, manda esta sección; las fotos reales quedan como apoyo.
+
+Imagen
+- Ilustración 2D por capas tipo recorte: formas limpias, textura de puntos, luz y sombra suaves, colores intensos y fondo con profundidad (parallax).
+- Personajes propios articulados: ojos, boca, brazos, aletas y cola se mueven siempre; reaccionan (miedo, sorpresa, alivio). Un humano propio que representa a "tú".
+- La acción que dice la voz ocurre en pantalla: muerde, persigue, suelta, se hunde. Cámara siempre en movimiento.
+- Escenario nuevo cada 3 a 10 s y algo nuevo en pantalla cada 1 a 2 s: día, atardecer, noche, fondo del mar, espacio, corte transversal.
+- Gráficos encima: visor de esquinas, círculo punteado, línea de medida, contador, etiqueta con dato o fecha, burbuja de pensamiento, tachado, comparación lado a lado.
+- Subtítulos arriba, en mayúsculas gruesas, palabra por palabra, con la palabra clave en color.
+
+Guion (60 a 110 s)
+1. Pregunta imposible en los primeros 5 s, ya con la acción en pantalla.
+2. Dos o tres pruebas de lo increíble, cada una con su dato.
+3. "Y tú..." mete al espectador en la historia.
+4. Contradicción que rompe la explicación fácil, con un caso real (fecha y lugar).
+5. "Entonces, ¿por qué...?" y la mejor explicación, con matices honestos ("que se sepa", "confirmada").
+6. Ejemplo que la demuestra, giro sorprendente e historia poco conocida.
+7. Cierre que devuelve a la pregunta inicial y "recuerda seguirme para más videos".
+Frases cortas, sin relleno; cada una deja una duda que contesta la siguiente.
