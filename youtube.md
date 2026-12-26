@@ -26,3 +26,39 @@ Si el tuyo desapareciera, ¿qué salvarías primero? Te leo 👇
 Suscríbete para más videos todos los días.
 Fuentes: NASA, Banco Mundial, Devpolicy, National Geographic, Smithsonian, RNZ, Fundación Thomson Reuters y Gobierno de Bahamas (ONU). El orden no es un ranking oficial.
 #geografia #paises #curiosidades #datoscuriosos
+
+## La Llorona (listos/llorona-final.mp4)
+Título: Si oyes llorar a una mujer cerca del río… no te acerques 😱 #shorts
+Descripción:
+La leyenda de la Llorona en Colombia: María Pardo en Antioquia, la Tarumama en Nariño, y una historia que podría ser más vieja que el país.
+¿Tú abres la puerta o apagas la luz? Te leo 👇
+Suscríbete para más videos todos los días.
+Leyenda popular; hay muchas versiones. Fuentes: Radio Nacional de Colombia, Canal Trece y Biblioteca del Congreso de EE. UU.
+#lallorona #leyendas #colombia #mitosyleyendas #terror
+
+## El Mohán (o Moán) (listos/mohan-final.mp4)
+Título: El monstruo del río al que los pescadores le dejan tabaco 🌊👁️ #shorts
+Descripción:
+La leyenda del Mohán, o Moán, el brujo del agua del río Magdalena.
+¿Villano o guardián? Te leo 👇
+Suscríbete para más videos todos los días.
+Leyenda popular; cada pueblo la cuenta distinto. Fuentes: Radio Nacional de Colombia, El Espectador y revista turística del Tolima.
+#mohan #leyendas #tolima #colombia #mitosyleyendas
+
+## Cómo se forma un tornado (listos/tornado-final.mp4)
+Título: ¿Cómo puede el aire arrancar una casa? 🌪️ #shorts
+Descripción:
+Aire caliente, aire frío y un giro que se acelera: así nace un tornado. Y en Colombia también pasan.
+¿Tú qué harías si ves uno? Te leo 👇
+Suscríbete para más videos todos los días.
+Fuentes: NOAA / NSSL, El Universal y El Heraldo (Soledad, 30 de agosto de 2025).
+#tornado #ciencia #clima #curiosidades #colombia
+
+## Cómo empezó todo (listos/universo-final.mp4)
+Título: Tu televisor viejo podía mostrarte el comienzo del universo 📺🌌 #shorts
+Descripción:
+El Big Bang explicado fácil: del comienzo del universo hasta ti, que estás hecho de estrellas.
+¿Qué crees que había antes? Te leo con respeto 👇
+Suscríbete para más videos todos los días.
+Fuentes: NASA, Universidad de Chicago, Premio Nobel, NPR y StarDate.
+#bigbang #universo #ciencia #curiosidades #espacio

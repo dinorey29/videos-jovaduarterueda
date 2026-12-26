@@ -7,7 +7,7 @@ RT="Este animal tiene tres corazones, sangre azul, ¡y casi piensa con los brazo
 def f0(y,sr):
     f,v,_=librosa.pyin(y.astype('float32'),fmin=60,fmax=420,sr=sr);f=f[v&~np.isnan(f)];return float(np.median(f))
 if __name__=='__main__':
-    torch.set_num_threads(4);out=pathlib.Path(sys.argv[3]);out.mkdir(parents=True,exist_ok=True)
+    torch.set_num_threads(int(__import__('os').environ.get('HILOS','4')));out=pathlib.Path(sys.argv[3]);out.mkdir(parents=True,exist_ok=True)
     m=Qwen3TTSModel.from_pretrained(sys.argv[1],device_map='cpu',dtype=torch.bfloat16)
     p=m.create_voice_clone_prompt(ref_audio=str(R),ref_text=RT)
     for i,t in enumerate(json.load(open(sys.argv[2],encoding='utf8'))):

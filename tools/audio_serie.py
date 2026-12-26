@@ -1,0 +1,78 @@
+"""Mezcla voz + musica + efectos. Uso: audio_serie.py id  (sin voz genera tiempos de prueba en silencio)"""
+import json,os,sys,numpy as np,soundfile as sf
+K=sys.argv[1];O=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/';sr=24000;FPS=30
+# acordes, tempo, tipo de musica, efectos (frase, palabra, sonido)
+CF={'llorona':([[45,52,57,60],[41,48,53,57],[43,50,55,58],[40,47,52,56]],72,'miedo',41,[(0,'llorar','lamento'),(1,'llorona','trueno'),(2,'aguas','agua'),(3,'caminar','pasos'),(4,'magdalena','agua'),(4,'quebradas','gotas'),(4,'tarumama','campana'),(5,'libro','pagina'),(5,'lloraba','lamento'),(6,'viento','viento'),(6,'animal','buho'),(7,'puerta','puerta'),(7,'luz','clic')]),
+'mohan':([[50,57,62,65],[48,55,60,64],[46,53,58,62],[45,52,57,61]],96,'selva',52,[(0,'tabaco','fuego'),(1,'enorme','golpe'),(1,'ojos','campana'),(2,'crecer','agua'),(2,'enredar','latigo'),(2,'voltear','chapuzon'),(3,'vacía','caida'),(4,'ropa','gotas'),(4,'fondo','burbujas'),(5,'tesoros','monedas'),(6,'cantando','silbido'),(7,'giro','barrido'),(8,'villano','golpe')]),
+'tornado':([[57,60,64,69],[53,57,60,65],[55,59,62,67],[52,56,59,64]],124,'accion',63,[(0,'arrancar','madera'),(1,'caliente','fuego'),(1,'frío','campana'),(2,'rápido','viento'),(2,'lápiz','palitos'),(3,'levanta','subida'),(3,'supercelda','trueno'),(4,'nunca','caida'),(5,'patinadora','hielo'),(5,'suelo','golpe'),(6,'fuerte','barrido'),(6,'carro','motor'),(7,'soledad','sirena'),(8,'métete','puerta')]),
+'universo':([[53,60,64,69],[55,62,67,71],[57,64,69,72],[52,59,64,67]],88,'espacio',74,[(0,'televisor','estatica'),(1,'apretado','subida'),(2,'crecer','explosion'),(2,'estiró','barrido'),(3,'átomos','campana'),(3,'luz','hielo'),(4,'ruido','estatica'),(5,'encendieron','fuego'),(5,'hierro','metal'),(6,'tierra','golpe'),(7,'antes','caida'),(8,'estrellas','monedas')])}
+CH,BPM,EST,SEED,FX=CF[K];rng=np.random.default_rng(SEED)
+L=json.load(open(O+f'guion-{K}.json',encoding='utf8'));P=O+f'voz/{K}/';out=[];sc=[];f=0
+TT=json.load(open(P+'tiempos.json')) if os.path.exists(P+'tiempos.json') else None
+for i,t in enumerate(L):
+    w=t.split();gap=1.5 if i==len(L)-1 else (.6 if EST=='miedo' else .4)
+    if TT:
+        a,_=sf.read(P+f'voz{i}.wav');nz=np.where(abs(a)>.01)[0];z=nz[0]/sr;a=a[nz[0]:nz[-1]+1];a=a/np.sqrt(np.mean(a**2))*.13;s=np.maximum(np.array(TT[i])-z,0)*FPS
+    else: a=np.zeros(int(sr*.36*len(w)));s=np.arange(len(w))*.36*FPS
+    n=int(np.ceil((len(a)/sr+gap)*FPS));e=np.r_[s[1:],len(a)/sr*FPS]
+    sc.append(dict(from_=f,dur=n,words=[dict(t=x,s=round(float(q),1),e=round(float(r),1)) for x,q,r in zip(w,s,e)]))
+    b=np.zeros(int(n*sr/FPS));b[:len(a)]=a;out.append(b);f+=n
+v=np.concatenate(out);N=len(v);m=np.zeros(N);bt=60/BPM;TAU=2*np.pi
+def lp(y,a):
+    F=np.fft.rfft(y);q=np.fft.rfftfreq(len(y),1/sr);return np.fft.irfft(F/(1+(q/a)**4),len(y))
+def add(at,y):
+    i=max(0,int(at*sr));y=y[:max(0,N-i)];m[i:i+len(y)]+=y
+tt=lambda d:np.arange(int(d*sr))/sr
+hz=lambda n:440*2**((n-69)/12)
+def pl(at,n,g,d=.7,k=5):
+    q=tt(d);h=hz(n);add(at,g*(np.sin(TAU*h*q)+.4*np.sin(2*TAU*h*q)*np.exp(-q*9)+.15*np.sin(3*TAU*h*q)*np.exp(-q*16))*np.exp(-q*k)*np.minimum(q/.004,1))
+def tn(at,f0,f1,d,g,k=6,vib=0):
+    q=tt(d);add(at,g*np.sin(TAU*(f0*q+(f1-f0)*q*q/(2*d))+vib*np.sin(TAU*5.5*q))*np.exp(-q*k)*np.minimum(q/.01,1)*np.minimum((d-q)/.03,1))
+def ns(at,d,cut,shape,g,lo=0):
+    q=tt(d);y=rng.normal(size=len(q));y=lp(y,cut)-(lp(y,lo) if lo else 0);add(at,g*y/abs(y).max()*shape(q/d))
+def pad(at,c,d,g,br=.6):
+    q=tt(d);w=np.sin(np.pi*q/d)**.5
+    for n in c:
+        for dt in(-.12,.12): add(at,g*w*np.sin(TAU*hz(n+dt)*q+br*np.sin(q*3)))
+drum=lambda at,g,a=55,k=12:add(at,g*np.sin(TAU*(a*tt(.5)+4*(1-np.exp(-tt(.5)*30))))*np.exp(-tt(.5)*k))
+sh=lambda at,g,d=.05:ns(at,d,9000,lambda x:np.exp(-5*x),g,4000)
+for i in range(int(N/sr/(bt*4))+1): pad(i*bt*4,[n+(12 if EST!='miedo' else 0) for n in CH[i%4]],bt*4.4,.014 if EST!='miedo' else .02)
+for j in range(int(N/sr/(bt/2))):
+    at=j*bt/2;c=CH[(j//8)%4];e=j%8
+    if EST=='miedo':   # caja de musica lenta y latido
+        if e in(0,3,6): pl(at,c[[0,1,2,3][(j//3)%4]]+24,.045,1.6,2.2)
+        if e in(0,1): drum(at,.14 if e==0 else .08,46,9)
+    elif EST=='selva': # tambora y marimba
+        if e in(0,3,6): drum(at,.2,62,13)
+        if e in(2,5,7): drum(at,.07,130,24)
+        sh(at,.03 if e%2 else .015)
+        pl(at,c[[0,2,1,3,2,0,3,1][e]]+12,.05,.4,11)
+    elif EST=='accion':
+        if e%2==0: drum(at,.2,52,17)
+        if e in(2,6): ns(at,.13,7000,lambda x:np.exp(-6*x),.08,1500)
+        pl(at,c[0]-12,.1,.25,11);pl(at,c[[0,2,3,1,3,2,1,2][e]]+12,.04,.3,9);sh(at,.03)
+    else:
+        pl(at,c[[0,1,2,3,2,3,1,2][e]]+12,.045,1.3,3)
+        if e==0: drum(at,.15,42,7)
+SF={'lamento':lambda a:(tn(a,620,410,1.7,.05,1,1.6),tn(a+.05,930,615,1.6,.02,1.2,1.6)),'trueno':lambda a:ns(a,2.2,170,lambda x:np.exp(-3*x),.4),
+'agua':lambda a:ns(a,1.6,900,lambda x:np.sin(np.pi*x)**2,.2),'pasos':lambda a:[ns(a+k*.42,.12,700,lambda x:np.exp(-6*x),.2) for k in range(4)],
+'gotas':lambda a:[tn(a+k*.19,900+230*(k%3),1700,.08,.06,30) for k in range(5)],'campana':lambda a:[tn(a,h,h,1.8,.035,2.4) for h in(660,1320,1788)],
+'pagina':lambda a:ns(a,.4,8000,lambda x:np.sin(np.pi*x),.13,1500),'viento':lambda a:ns(a,2.3,620,lambda x:np.sin(np.pi*x)*(1+.5*np.sin(18*x)),.25,150),
+'buho':lambda a:[tn(a+d,390,350,.32,.08,3) for d in(0,.42)],'puerta':lambda a:(tn(a,180,320,.7,.05,.8,5),drum(a+.72,.25,80,20)),'clic':lambda a:ns(a,.03,9000,lambda x:np.exp(-8*x),.25),
+'fuego':lambda a:[ns(a+rng.uniform(0,.9),.03,6000,lambda x:np.exp(-7*x),.13) for _ in range(14)],'golpe':lambda a:tn(a,75,32,1.3,.35,3),
+'latigo':lambda a:ns(a,.3,7000,lambda x:x**3*4*np.exp(-2*x),.2,900),'chapuzon':lambda a:(ns(a+.15,.9,2400,lambda x:np.exp(-5*x),.25),tn(a+.2,300,90,.4,.15,6)),
+'caida':lambda a:tn(a,620,150,.8,.07,2),'burbujas':lambda a:[tn(a+k*.11+rng.uniform(0,.05),rng.uniform(350,650),1200,.09,.06,28) for k in range(10)],
+'monedas':lambda a:[pl(a+k*.09,88+[0,4,7,12,16][k],.045,.6,7) for k in range(5)],'silbido':lambda a:[tn(a+k*.3,h,h2,.28,.05,1.5,.7) for k,(h,h2) in enumerate([(880,990),(1175,1175),(990,784)])],
+'barrido':lambda a:ns(a-.3,.9,2600,lambda x:np.sin(np.pi*x)**2,.17,300),'madera':lambda a:[ns(a+k*.12,.09,1600,lambda x:np.exp(-6*x),.24) for k in range(5)],
+'palitos':lambda a:[ns(a+k*.1,.05,3200,lambda x:np.exp(-7*x),.14) for k in range(6)],'subida':lambda a:tn(a,120,900,1.1,.07,.4),'hielo':lambda a:[tn(a+k*.08,1800+260*k,2000+260*k,.25,.03,9) for k in range(6)],
+'motor':lambda a:[tn(a+.05,h,h*1.9,1.2,.05,1) for h in(95,190,286)],'sirena':lambda a:tn(a,520,760,1.3,.05,.6,9),'estatica':lambda a:ns(a,1.1,9500,lambda x:np.minimum(1,8*(1-x)),.06,1800),
+'explosion':lambda a:(tn(a,85,28,2,.4,2),ns(a,1.8,1300,lambda x:np.exp(-4*x),.25)),'metal':lambda a:[tn(a,h,h,.9,.04,5) for h in(523,1411,2210)]}
+import unicodedata,re;nm=lambda s:re.sub(r'[^\wáéíóúñü]','',s.lower())
+for i,k,s in FX:
+    q=[x['s'] for x in sc[i]['words'] if nm(x['t'])==k];assert q,(i,k);SF[s](sc[i]['from_']/FPS+q[0]/FPS)
+F=int(.6*sr);m[-F:]*=np.linspace(1,0,F)
+# la musica se ajusta a 11 dB por debajo de la voz
+a=abs(v)>.02;env=np.clip(lp(abs(v),4)*7,0,1);mus=m*(1-.5*env)
+if a.any(): mus*=np.std((v*.85)[a])/np.std(mus[a])*10**(-11/20)
+mx=np.tanh((v*.85+mus)*1.05);mx=mx/abs(mx).max()*.93
+sf.write(O+f'public/{K}.wav',mx,sr);json.dump(dict(total=f,scenes=sc),open(O+f'src/{K}.json','w'),ensure_ascii=False);print(K,round(f/FPS,1),[round(s['dur']/FPS,1) for s in sc])

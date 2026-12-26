@@ -45,3 +45,6 @@ Frases cortas, sin relleno; cada una deja una duda que contesta la siguiente.
 
 ## Formato aprobado
 - El dueño aprobó el formato de `listos/islas-final.mp4` ("ese formato me encantó", 26-dic-2026). Es el modelo para todos los videos: usar `src/kit.tsx` y seguir la estructura de `src/Islas.tsx`, con escenas, personajes y objetos nuevos en cada video.
+- Para un video nuevo: guion-X.json, `tools/voz.py`, `tools/tiempos.py`, una entrada en `tools/audio_serie.py` y `src/X.tsx` con `make()` de `src/serie.tsx` (modelos: Llorona, Mohan, Tornado, Universo). Revisar con `node tools/muestras.cjs X carpeta auto`.
+- Entregar siempre textos para Instagram (`caption-X.txt`), YouTube (`youtube.md`) y TikTok (`tiktok.md`).
+- Leyendas: decir que es leyenda y que hay versiones; tratar con respeto a pueblos indígenas y campesinos.
