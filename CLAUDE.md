@@ -39,3 +39,6 @@ Guion (60 a 110 s)
 6. Ejemplo que la demuestra, giro sorprendente e historia poco conocida.
 7. Cierre que devuelve a la pregunta inicial y "recuerda seguirme para más videos".
 Frases cortas, sin relleno; cada una deja una duda que contesta la siguiente.
+
+## YouTube Shorts
+- Con cada video nuevo, añadir su título y descripción a `youtube.md` y enviárselos al dueño junto con el video.
