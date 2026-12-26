@@ -2,6 +2,7 @@ import { MyComposition } from "./Composition";
 import { PortadaStill } from "./Portada";
 import { MarComposition } from "./Mar";
 import { ElefanteComposition } from "./Elefante";
+import { IslasComposition } from "./Islas";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -10,6 +11,7 @@ export const RemotionRoot: React.FC = () => {
       <PortadaStill />
       <MarComposition />
       <ElefanteComposition />
+      <IslasComposition />
     </>
   );
 };

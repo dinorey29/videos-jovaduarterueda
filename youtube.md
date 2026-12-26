@@ -18,11 +18,11 @@ Suscríbete para más videos todos los días.
 Fuentes: Georgia Tech (2021), Current Biology (2023) y Scholastic Science World.
 #elefante #animales #curiosidades #datoscuriosos
 
-## Países bajo el mar (listos/mar-final.mp4)
-Título: 5 países que podrían quedar bajo el mar 🌊 #shorts
+## Países bajo el mar (listos/islas-final.mp4)
+Título: ¿Por qué un país entero está haciendo las maletas? 🧳🌊 #shorts
 Descripción:
-En uno de ellos, más de la mitad de la gente ya pidió irse.
-Si tu país desapareciera, ¿a dónde irías? Te leo 👇
+Se llama Tuvalu, y más de la mitad de su gente ya pidió irse. Y no es el único país en riesgo.
+Si el tuyo desapareciera, ¿qué salvarías primero? Te leo 👇
 Suscríbete para más videos todos los días.
-Fuentes: NASA, Banco Mundial, National Geographic, RNZ, Devpolicy, WorldAtlas y Gobierno de Bahamas (ONU). El orden no es un ranking oficial.
+Fuentes: NASA, Banco Mundial, Devpolicy, National Geographic, Smithsonian, RNZ, Fundación Thomson Reuters y Gobierno de Bahamas (ONU). El orden no es un ranking oficial.
 #geografia #paises #curiosidades #datoscuriosos

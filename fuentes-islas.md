@@ -1,0 +1,6 @@
+- Tuvalu: 8.750 inscritos para 280 cupos al año (Devpolicy, 2025); 2050 bajo la marea alta (NASA Earth Observatory 153047); escaneo lidar de sus 124 islas e islotes y plan de primera nación digital (Context/Thomson Reuters Foundation, Global Voices 2026).
+- Bahamas: 80 % de la tierra a menos de 1,5 m (NDC ante la ONU, 2022). Cerdos nadadores de Big Major Cay, Exuma (bahamas.com).
+- Kiribati: compra de tierras en Fiyi en 2014, oficialmente por seguridad alimentaria (RNZ). No decir que fue para mudar a la gente.
+- Islas Marshall: mapas de palitos, usados para enseñar y no a bordo (Smithsonian). ~40 % de edificios de Majuro con 1 m (Banco Mundial, 2021).
+- Maldivas: gabinete bajo el agua, 17-oct-2009, frente a Girifushi (National Geographic, UPI). Hulhumale, isla artificial a ~2 m (National Geographic).
+- El orden del conteo no es un ranking oficial.
