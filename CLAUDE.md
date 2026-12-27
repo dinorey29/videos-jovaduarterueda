@@ -61,3 +61,8 @@ Referencias: tiktok.com/@dateunshortxtra/video/7717727176979647752 (calamares, 5
 - Cada red lleva su nombre en la tarjeta final: `tools/version_red.sh COMPOSICION id tiktok|youtube` (parte de `listos/`, crea `out/id-red.mp4`; copiar a `redes/` y subir a GitHub). Para varios a la vez: `npx remotion bundle` una vez y `PAQUETE=carpeta`.
 - Luego `upload_asset` con el enlace raw de GitHub y `create_post` (automatic, customScheduled, isAiGenerated true, YouTube short, público, no para niños). Textos: `tiktok.md` y `youtube.md`. Máximo 10 programados por red en el plan gratis.
 - Antes de publicar, revisar con `list_posts` y el perfil público que el usuario no lo haya subido ya a mano (el 26 dic ya había subido a YouTube pulpo, islas, elefante y Mohán).
+
+## Skill lemo-opuscar (99 estilos de película hechos con código)
+- El usuario pidió usarla (26 dic 2026): https://github.com/lemomo-ai/lemo-opuscar . Si falta: copiar `plugin/skills/lemo-opuscar/` a `~/.claude/skills/` y correr `scripts/setup.sh` (y `deps` antes del primer render).
+- Los videos hechos con ella son del usuario, también comerciales. No copiar sus guías (.md) a este repositorio (licencia CC BY-NC).
+- Mantener lo nuestro: vertical 1080x1920, voz Hombre 1, final "recuerda seguirme", fuentes verificadas, guion propio.
