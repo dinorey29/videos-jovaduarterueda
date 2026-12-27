@@ -48,3 +48,10 @@ Frases cortas, sin relleno; cada una deja una duda que contesta la siguiente.
 - Para un video nuevo: guion-X.json, `tools/voz.py`, `tools/tiempos.py`, una entrada en `tools/audio_serie.py` y `src/X.tsx` con `make()` de `src/serie.tsx` (modelos: Llorona, Mohan, Tornado, Universo). Revisar con `node tools/muestras.cjs X carpeta auto`.
 - Entregar siempre textos para Instagram (`caption-X.txt`), YouTube (`youtube.md`) y TikTok (`tiktok.md`).
 - Leyendas: decir que es leyenda y que hay versiones; tratar con respeto a pueblos indígenas y campesinos.
+
+## Formato mejorado (pedido por el dueño el 26-dic-2026 en la noche; manda sobre lo anterior)
+Referencias: tiktok.com/@dateunshortxtra/video/7717727176979647752 (calamares, 5 M de vistas, 107 s, 60 cuadros por segundo) y https://vt.tiktok.com/ZSt8orCP3/ (historia de Eusebio, 19 M de vistas, 195 s, 3D). Copiar la técnica, nunca guion, personajes, dibujos ni logo.
+- Informativos: 60 cuadros por segundo con `make60()` de `src/serie60.tsx` (modelo: `src/Tortuga.tsx`). Cada escena entra con impulso de cámara (in, out, up, down, left, right) y anticipa la siguiente; variar las entradas. Cuerpos flexibles (aletas, tentáculos y colas con la punta retrasada), párpados, rebote al aparecer, medidas y contadores. Paleta corta: fondo azul o turquesa, un color fuerte y verde limón para datos. Se vale tomar más tiempo de render.
+- Historias y leyendas: 3D con luz de cine (three.js): atardecer y noche, luna, sombras largas, brillo de fuego, niebla, personajes propios de ojos grandes con gestos, primeros planos y planos abiertos, una idea visual por frase. Subtítulo pequeño: palabra actual en blanco y las anteriores en gris.
+- Música según el tema de cada video (estilo propio en `tools/audio_serie.py`) y que cambie de intensidad con la historia.
+- Contraseñas: nunca pedirlas ni usarlas. TikTok solo con conexión oficial autorizada por el dueño.

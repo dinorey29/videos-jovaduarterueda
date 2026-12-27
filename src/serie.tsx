@@ -6,7 +6,7 @@ export type Data = {total: number; scenes: {from_: number; dur: number; words: {
 export type Draw = (f: number, d: number) => React.ReactNode;
 export type Beat = [string | 0, Draw, number?]; // palabra que la dispara, dibujo, numero de repeticion
 export const norm = (s: string) => s.toLowerCase().replace(/[^\p{L}\d]/gu, '');
-const CSS = [600, 900].map((w) => `@font-face{font-family:PoppinsLocal;font-weight:${w};font-display:block;src:url(${staticFile(`poppins-${w}.woff2`)}) format('woff2')}`).join('');
+export const CSS = [600, 900].map((w) => `@font-face{font-family:PoppinsLocal;font-weight:${w};font-display:block;src:url(${staticFile(`poppins-${w}.woff2`)}) format('woff2')}`).join('');
 export const at = (d: Data, i: number, w: string, n = 0) => { const q = d.scenes[i].words.filter((x) => norm(x.t) === w)[n]; if (!q) throw new Error(`no esta "${w}" en la frase ${i}`); return q.s; };
 export const YOU: Look = {skin: '#e0a77a', hair: '#6b3d1c', shirt: '#6b4be0', pants: '#22324f', pelo: 'corto'};
 export const Grain: React.FC<{y: number; c: string; h?: number; a?: number; ph?: number}> = ({y, c, h = 1200, a = 60, ph = 0}) => <Cut fill={c} d={`M-150 ${y + h} L-150 ${y + a * S(ph)} Q150 ${y - a + a * S(ph + 1)} 420 ${y + a * 0.3} T900 ${y - a * 0.2} T1240 ${y + a * S(ph + 2) * 0.5} L1240 ${y + h}z`} drop={false} />;

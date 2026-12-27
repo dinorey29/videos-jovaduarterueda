@@ -7,6 +7,7 @@ import { Llorona } from "./Llorona";
 import { Mohan } from "./Mohan";
 import { Tornado } from "./Tornado";
 import { Universo } from "./Universo";
+import { Tortuga } from "./Tortuga";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -20,6 +21,7 @@ export const RemotionRoot: React.FC = () => {
       <Mohan.Comp />
       <Tornado.Comp />
       <Universo.Comp />
+      <Tortuga.Comp />
     </>
   );
 };
