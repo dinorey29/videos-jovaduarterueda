@@ -84,3 +84,4 @@ Referencias: tiktok.com/@dateunshortxtra/video/7717727176979647752 (calamares, 5
 - Madremonte: leyenda; popular en Antioquia y Caldas (Radio Nacional); mitad mujer, mitad monte, cubierta de musgo y hojas. Contarla como leyenda.
 - Longyearbyen (Svalbard): NO es ilegal nacer ni morir, eso es un mito. Verdad: no hay entierros de ataúd nuevos desde 1950 por el suelo congelado; las embarazadas viajan antes del parto por falta de hospital grande. Contarlo como mito y verdad.
 - Barranquilla (3 lugares): necesita videos grabados por el usuario; no inventar imágenes de lugares reales.
+- OJO (27 dic): lo que el usuario sube a mano a YouTube también gasta el cupo diario de Buffer. Si sube algo antes, la publicación programada falla ("daily posting limit"). Orden: primero la de Buffer, después la manual; o todo a mano.
