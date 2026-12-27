@@ -6,7 +6,8 @@ CF={'llorona':([[45,52,57,60],[41,48,53,57],[43,50,55,58],[40,47,52,56]],72,'mie
 'mohan':([[50,57,62,65],[48,55,60,64],[46,53,58,62],[45,52,57,61]],96,'selva',52,[(0,'tabaco','fuego'),(1,'enorme','golpe'),(1,'ojos','campana'),(2,'crecer','agua'),(2,'enredar','latigo'),(2,'voltear','chapuzon'),(3,'vacía','caida'),(4,'ropa','gotas'),(4,'fondo','burbujas'),(5,'tesoros','monedas'),(6,'cantando','silbido'),(7,'giro','barrido'),(8,'villano','golpe')]),
 'tornado':([[57,60,64,69],[53,57,60,65],[55,59,62,67],[52,56,59,64]],124,'accion',63,[(0,'arrancar','madera'),(1,'caliente','fuego'),(1,'frío','campana'),(2,'rápido','viento'),(2,'lápiz','palitos'),(3,'levanta','subida'),(3,'supercelda','trueno'),(4,'nunca','caida'),(5,'patinadora','hielo'),(5,'suelo','golpe'),(6,'fuerte','barrido'),(6,'carro','motor'),(7,'soledad','sirena'),(8,'métete','puerta')]),
 'universo':([[53,60,64,69],[55,62,67,71],[57,64,69,72],[52,59,64,67]],88,'espacio',74,[(0,'televisor','estatica'),(1,'apretado','subida'),(2,'crecer','explosion'),(2,'estiró','barrido'),(3,'átomos','campana'),(3,'luz','hielo'),(4,'ruido','estatica'),(5,'encendieron','fuego'),(5,'hierro','metal'),(6,'tierra','golpe'),(7,'antes','caida'),(8,'estrellas','monedas')]),
-'tortuga':([[50,57,62,66],[47,54,59,62],[43,50,55,59],[45,52,57,61]],104,'mar',85,[(0,'cuando','olas'),(0,'pero','golpe'),(1,'es','olas'),(1,'sube','pasos'),(1,'cava','arena'),(1,'cien','burbujas'),(2,'lágrimas','gotas'),(2,'gelatina','resorte'),(3,'bajemos','chapuzon'),(3,'sal','arena'),(3,'comer','mordida'),(4,'cámaras','clic'),(4,'doscientas','monedas'),(5,'tomaras','burbujas'),(5,'deshidratarías','caida'),(6,'secreto','campana'),(6,'sangre','latido'),(7,'doble','hielo'),(8,'estudio','pagina'),(8,'ocho','subida'),(8,'cuatro','cristal'),(9,'nadie','olas'),(10,'para','barrido'),(10,'te','campana')])}
+'tortuga':([[50,57,62,66],[47,54,59,62],[43,50,55,59],[45,52,57,61]],104,'mar',85,[(0,'cuando','olas'),(0,'pero','golpe'),(1,'es','olas'),(1,'sube','pasos'),(1,'cava','arena'),(1,'cien','burbujas'),(2,'lágrimas','gotas'),(2,'gelatina','resorte'),(3,'bajemos','chapuzon'),(3,'sal','arena'),(3,'comer','mordida'),(4,'cámaras','clic'),(4,'doscientas','monedas'),(5,'tomaras','burbujas'),(5,'deshidratarías','caida'),(6,'secreto','campana'),(6,'sangre','latido'),(7,'doble','hielo'),(8,'estudio','pagina'),(8,'ocho','subida'),(8,'cuatro','cristal'),(9,'nadie','olas'),(10,'para','barrido'),(10,'te','campana')]),
+'mapa':([[48,55,60,64],[45,52,57,60],[41,48,53,57],[43,50,55,59]],112,'viaje',96,[(0,'mentido','subida'),(0,'mira','barrido'),(1,'realidad','caida'),(1,'catorce','burbujas'),(2,'rusia','golpe'),(2,'doble','subida'),(3,'chiquita','clic'),(3,'españa','resorte'),(4,'quién','campana'),(4,'gerardus','pagina'),(4,'marineros','olas'),(5,'pela','arena'),(5,'rompe','madera'),(6,'estiró','resorte'),(6,'polos','barrido'),(7,'recta','pasos'),(7,'brújula','metal'),(7,'mar','olas'),(8,'celular','clic'),(8,'africana','monedas'),(8,'reales','hielo'),(9,'desconfía','golpe'),(9,'te','campana')])}
 CH,BPM,EST,SEED,FX=CF[K];rng=np.random.default_rng(SEED)
 L=json.load(open(O+f'guion-{K}.json',encoding='utf8'));P=O+f'voz/{K}/';out=[];sc=[];f=0
 TT=json.load(open(P+'tiempos.json')) if os.path.exists(P+'tiempos.json') else None
@@ -57,6 +58,14 @@ for j in range(int(N/sr/(bt/2))):
         if lv>2 and e in(0,4): drum(at,.17,54,15)
         if lv>2 and e in(2,6): ns(at,.09,6000,lambda x:np.exp(-7*x),.05,1800)
         if lv>2 and e in(1,4,7): pl(at,c[[3,1,2][(e-1)//3]]+24,.026,.5,8)
+    elif EST=='viaje':  # cuerdas pizzicato de aventura; tramo antiguo mas suave con Mercator
+        T0=sc[4]['from_']/FPS;T1=sc[7]['from_']/FPS;so=T0<=at<T1
+        if e in(0,3,6): pl(at,c[[0,2,1][e//3]]-12+(12 if so else 0),.1,.3,10)
+        pl(at,c[[0,2,3,2,1,3,2,1][e]]+12,.045,.35,12)
+        if e in(0,4) and (j//16)%2: tn(at,hz(c[[3,2][e//4]]+12),hz(c[[3,2][e//4]]+12),.5,.03,3,.25)
+        if not so: sh(at,.026 if e%2 else .014)
+        if not so and e in(0,4): drum(at,.17,56,15)
+        if not so and e in(2,6): ns(at,.08,6500,lambda x:np.exp(-7*x),.06,2000)
     elif EST=='accion':
         if e%2==0: drum(at,.2,52,17)
         if e in(2,6): ns(at,.13,7000,lambda x:np.exp(-6*x),.08,1500)

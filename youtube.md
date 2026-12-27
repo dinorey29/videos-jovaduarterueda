@@ -62,3 +62,11 @@ El Big Bang explicado fácil: del comienzo del universo hasta ti, que estás hec
 Suscríbete para más videos todos los días.
 Fuentes: NASA, Universidad de Chicago, Premio Nobel, NPR y StarDate.
 #bigbang #universo #ciencia #curiosidades #espacio
+
+## Por qué lloran las tortugas
+Título: ¿Por qué lloran las tortugas marinas? 🐢💧
+Descripción: No están tristes: así sacan de su cuerpo la sal del mar. Las medusas al día y los litros por hora son cálculos de estudios. Fuentes: NOAA, Live Science, Davenport (2017), Heaslip y otros (2012). Suscríbete para más videos. #Shorts #tortugas #animales #curiosidades
+
+## El verdadero tamaño de los países
+Título: El mapa de tu colegio te mintió 🗺️🤯
+Descripción: África es 14 veces más grande que Groenlandia, aunque en el mapa casi no se note. Te cuento quién hizo ese mapa y por qué. Fuentes: Britannica, NPR, Natural Earth. Suscríbete para más videos. #Shorts #geografia #mapa #curiosidades

@@ -19,3 +19,9 @@ Sígueme para más videos. Fuentes: NOAA / NSSL, El Universal y El Heraldo (Sole
 Tu televisor viejo podía mostrarte el comienzo del universo 📺🌌 ¿Qué crees que había antes?
 Sígueme para más videos. Fuentes: NASA, Universidad de Chicago, Premio Nobel, NPR y StarDate.
 #bigbang #universo #ciencia #datoscuriosos #parati
+
+## Por qué lloran las tortugas
+¿Por qué lloran las tortugas marinas? No es tristeza 🐢💧 ¿Qué animal explico mañana? #tortugas #animales #oceano #curiosidades #sabiasque
+
+## El verdadero tamaño de los países
+El mapa de tu colegio te mintió toda la vida 🗺️🤯 ¿Qué país comparo ahora? #mapa #geografia #colombia #curiosidades #sabiasque
