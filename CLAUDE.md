@@ -66,3 +66,11 @@ Referencias: tiktok.com/@dateunshortxtra/video/7717727176979647752 (calamares, 5
 - El usuario pidió usarla (26 dic 2026): https://github.com/lemomo-ai/lemo-opuscar . Si falta: copiar `plugin/skills/lemo-opuscar/` a `~/.claude/skills/` y correr `scripts/setup.sh` (y `deps` antes del primer render).
 - Los videos hechos con ella son del usuario, también comerciales. No copiar sus guías (.md) a este repositorio (licencia CC BY-NC).
 - Mantener lo nuestro: vertical 1080x1920, voz Hombre 1, final "recuerda seguirme", fuentes verificadas, guion propio.
+
+## Decisión final de estilo (26 dic 2026, noche; manda sobre todo lo anterior)
+- Seguir con el estilo de los calamares (`make60`) para no gastar tokens. No usar lemo-opuscar ni otros estilos salvo que el usuario lo pida.
+- Pidió: animación fluida "como en tiempo real", explicación clara y detallada paso a paso, todo variado (no repetitivo), aspecto más real y 3D, e iluminación variada como en los calamares.
+- Usar siempre `src/luz.tsx`: `<Vol k="mar|atardecer|luna|estudio|fuego|selva">` envuelve personajes y objetos principales (volumen, sombra, contraluz), `<Piso>` pone la sombra en el suelo y `<Aire>` va encima (rayos, polvo, destello). Cambiar de luz entre escenas: mínimo 4 ambientes por video, nunca el mismo más de dos escenas seguidas. Ejemplo: `src/PruebaLuz.tsx`.
+- Explicar mostrando: exterior, acercamiento, corte por dentro y proceso en movimiento, con medidas y etiquetas. No repetir plano ni encuadre.
+- `Vol` tarda en crear el video (10 s de video, unos 5 min): máximo 2 o 3 por escena, render en segundo plano y por partes en paralelo sin pasar de 4 procesos.
+- Ahorrar tokens: reutilizar piezas de `kit.tsx` y de videos anteriores, leer solo lo necesario, una hoja de muestras antes del render y una después.
