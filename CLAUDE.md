@@ -74,3 +74,4 @@ Referencias: tiktok.com/@dateunshortxtra/video/7717727176979647752 (calamares, 5
 - Explicar mostrando: exterior, acercamiento, corte por dentro y proceso en movimiento, con medidas y etiquetas. No repetir plano ni encuadre.
 - `Vol` tarda en crear el video (10 s de video, unos 5 min): máximo 2 o 3 por escena, render en segundo plano y por partes en paralelo sin pasar de 4 procesos.
 - Ahorrar tokens: reutilizar piezas de `kit.tsx` y de videos anteriores, leer solo lo necesario, una hoja de muestras antes del render y una después.
+- El usuario aprobó la luz de `out/prueba-luz.mp4` ("me encanta ese formato", 26 dic 2026): dejar la intensidad de `src/luz.tsx` como está y usarla en todos los videos nuevos, desde el del tábano (29 dic).
