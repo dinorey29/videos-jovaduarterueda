@@ -70,3 +70,12 @@ Descripción: No están tristes: así sacan de su cuerpo la sal del mar. Las med
 ## El verdadero tamaño de los países
 Título: El mapa de tu colegio te mintió 🗺️🤯
 Descripción: África es 14 veces más grande que Groenlandia, aunque en el mapa casi no se note. Te cuento quién hizo ese mapa y por qué. Fuentes: Britannica, NPR, Natural Earth. Suscríbete para más videos. #Shorts #geografia #mapa #curiosidades
+
+## La rana que se congela y revive (listos/rana-final.mp4)
+Título: Este animal se congela y vuelve a la vida 🐸❄️ #shorts
+Descripción:
+La rana de la madera pasa el invierno congelada: su corazón se detiene y en primavera vuelve a latir.
+¿Tú aguantarías un invierno así? Te leo 👇
+Suscríbete para más videos todos los días.
+Fuentes: Larson y otros (Journal of Experimental Biology, 2014), Servicio de Parques Nacionales de EE. UU., National Geographic y PBS NOVA.
+#rana #animales #curiosidades #ciencia #alaska

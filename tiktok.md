@@ -40,3 +40,6 @@ Sígueme para más videos. Fuentes: NASA, Universidad de Chicago, Premio Nobel, 
 
 ## El verdadero tamaño de los países
 El mapa de tu colegio te mintió toda la vida 🗺️🤯 ¿Qué país comparo ahora? #mapa #geografia #colombia #curiosidades #sabiasque
+
+## La rana que se congela y revive (listos/rana-final.mp4)
+Se congela, su corazón se detiene… y vuelve a la vida 🐸❄️ ¿Tú aguantarías? #rana #animales #alaska #curiosidades #sabiasque

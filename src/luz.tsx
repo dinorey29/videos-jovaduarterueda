@@ -13,9 +13,9 @@ export const LUCES: Record<Luz, L> = {
   fuego: {az: 75, el: 32, key: '#ffc27a', sh: '#2a0d22', rim: '#ff5a2a', raz: 270, tinte: '#ff4a12', o: 0.2, foco: [540, 1700]},
   selva: {az: 250, el: 50, key: '#fbffd6', sh: '#0d3b33', rim: '#c8ff6a', raz: 60, tinte: '#1f7a3f', o: 0.14, foco: [340, -60]},
 };
-export const Vol: React.FC<{k: Luz; b?: number; children: React.ReactNode}> = ({k, b = 24, children}) => {
-  const l = LUCES[k], id = `vol-${k}-${b}`, far = 1.9;
-  return <><filter id={id} filterUnits="userSpaceOnUse" x={-150} y={-150} width={W + 300} height={H + 300} colorInterpolationFilters="sRGB">
+export const Vol: React.FC<{k: Luz; b?: number; box?: [number, number, number, number]; children: React.ReactNode}> = ({k, b = 24, box = [-150, -150, W + 300, H + 300], children}) => {
+  const l = LUCES[k], id = `vol-${k}-${b}-${box.map(Math.round).join('_')}`, far = 1.9;
+  return <><filter id={id} filterUnits="userSpaceOnUse" x={box[0]} y={box[1]} width={box[2]} height={box[3]} colorInterpolationFilters="sRGB">
     <feGaussianBlur in="SourceAlpha" stdDeviation={b} result="bl" /><feGaussianBlur in="SourceAlpha" stdDeviation={b / 4} result="bs" />
     <feDiffuseLighting in="bl" surfaceScale={b * far} diffuseConstant={1.25} lightingColor="#fff" result="d0"><feDistantLight azimuth={l.az} elevation={l.el} /></feDiffuseLighting>
     <feFlood floodColor={l.sh} result="sh" /><feBlend in="d0" in2="sh" mode="screen" result="d1" /><feBlend in="SourceGraphic" in2="d1" mode="multiply" result="m" />
