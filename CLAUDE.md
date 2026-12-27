@@ -75,3 +75,4 @@ Referencias: tiktok.com/@dateunshortxtra/video/7717727176979647752 (calamares, 5
 - `Vol` tarda en crear el video (10 s de video, unos 5 min): máximo 2 o 3 por escena, render en segundo plano y por partes en paralelo sin pasar de 4 procesos.
 - Ahorrar tokens: reutilizar piezas de `kit.tsx` y de videos anteriores, leer solo lo necesario, una hoja de muestras antes del render y una después.
 - El usuario aprobó la luz de `out/prueba-luz.mp4` ("me encanta ese formato", 26 dic 2026): dejar la intensidad de `src/luz.tsx` como está y usarla en todos los videos nuevos, desde el del tábano (29 dic).
+- Marca de agua `@jovannyduarte01` en todos los videos nuevos (pedido el 26 dic 2026): `src/marca.tsx`. `make60` la pone sola; si un video usa otra base, agregar `<Marca />`. Va igual en Instagram, TikTok y YouTube.

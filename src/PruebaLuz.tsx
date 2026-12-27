@@ -4,6 +4,7 @@ import {Bubbles, Defs, G, H, rnd, S, Sea, Stars, W} from './kit';
 import {CSS} from './serie';
 import {Defs60} from './serie60';
 import {Aire, LUCES, Luz, Piso, Vol} from './luz';
+import {Marca} from './marca';
 import {Turtle} from './Tortuga';
 // prueba corta: la misma tortuga con cuatro iluminaciones (sin publicar)
 const R: React.FC<{a: string; b: string; c?: string}> = ({a, b, c}) => <><linearGradient id="pr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={a} /><stop offset=".5" stopColor={b} /><stop offset="1" stopColor={c ?? b} /></linearGradient><rect x={-300} y={-300} width={W + 600} height={H + 600} fill="url(#pr)" /></>;
@@ -16,6 +17,6 @@ const ESC: [Luz, (f: number) => React.ReactNode][] = [
 ];
 const D = 150;
 const C: React.FC = () => { const fr = useCurrentFrame(), n = Math.min(3, Math.floor(fr / D)), f = (fr - n * D) / 2, [k, d] = ESC[n], z = 1.02 + 0.0011 * f + 0.2 * Math.exp(-f / 3.4);
-  return <AbsoluteFill style={{background: '#02030c', overflow: 'hidden'}}><style>{CSS}</style><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}><Defs /><Defs60 /><g transform={`translate(540 1000) scale(${z}) translate(-540 -1000)`}>{d(f)}<Aire k={k} f={f} /></g><rect width={W} height={H} fill="url(#vig)" opacity={0.8} /></svg></AbsoluteFill>; };
+  return <AbsoluteFill style={{background: '#02030c', overflow: 'hidden'}}><style>{CSS}</style><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}><Defs /><Defs60 /><g transform={`translate(540 1000) scale(${z}) translate(-540 -1000)`}>{d(f)}<Aire k={k} f={f} /></g><rect width={W} height={H} fill="url(#vig)" opacity={0.8} /></svg><Marca /></AbsoluteFill>; };
 export const PruebaLuz = () => <Composition id="PruebaLuz" component={C} durationInFrames={D * 4} fps={60} width={W} height={H} />;
 void LUCES; void rnd;

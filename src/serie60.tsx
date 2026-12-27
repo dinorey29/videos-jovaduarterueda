@@ -3,6 +3,9 @@ import React from 'react';
 import {AbsoluteFill, Audio, Composition, staticFile, useCurrentFrame} from 'remotion';
 import {Defs, H, lerp, rnd, S, W} from './kit';
 import {at, CSS, Data, Draw, norm} from './serie';
+import {Marca} from './marca';
+// terminados antes de pedir la marca: version_red.sh solo rehace su final y no debe aparecer a medias
+const SIN_MARCA = ['Tortuga', 'Mapa'];
 export type Enter = 'in' | 'out' | 'up' | 'down' | 'left' | 'right' | 'cut';
 export type Beat60 = [string | 0, Draw, Enter?, number?]; // palabra, dibujo, entrada de camara, repeticion
 export const expo = (t: number, k = 4) => Math.exp(-Math.max(0, t) / k);
@@ -32,6 +35,7 @@ export const make60 = (id: string, data: Data, beats: Beat60[][], keys: string) 
       <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{fontFamily: 'PoppinsLocal', position: 'absolute'}}><Defs /><Defs60 /><g transform={`translate(${540 + px + 6 * S(fr / 26)} ${1000 + py + 7 * S(fr / 33)}) rotate(${0.35 * S(fr / 41)}) scale(${z}) translate(-540 -1000)`}>{q.draw(t, d)}</g><Streaks v={e > x ? v : vn} k={kk} f={t} /><rect width={W} height={H} fill="url(#vig)" opacity={0.8} /></svg>
       <AbsoluteFill style={{background: 'linear-gradient(#000a, #0005 18%, transparent 29%)'}} />
       {fl >= a ? <div style={{position: 'absolute', left: 190, right: 190, top: 1440, background: '#060c1fee', borderRadius: 28, padding: '22px 30px', textAlign: 'center', color: '#fff', fontFamily: 'PoppinsLocal', scale: String(spr(fl, a))}}><div style={{fontSize: 46, fontWeight: 900}}>{cuenta}</div><div style={{fontSize: 34, fontWeight: 600, margin: '4px 0 18px'}}>Videos nuevos todos los días</div><div style={{scale: String(1 - 0.1 * Math.max(0, 1 - Math.abs(fl - tap) / 5)), background: on ? '#ffffff2e' : '#1d9bf0', borderRadius: 20, padding: '15px 0', fontSize: 48, fontWeight: 900}}>{on ? hecho : boton}</div></div> : null}
+      {SIN_MARCA.includes(id) ? null : <Marca />}
       <Caps60 words={data.scenes[si].words} f={fs} keys={KEYS} />
     </AbsoluteFill>;
   };
