@@ -1,3 +1,4 @@
+import {red} from './red';
 import React from 'react';
 import {AbsoluteFill, Audio, Composition, staticFile, useCurrentFrame} from 'remotion';
 import data from './islas.json';
@@ -87,7 +88,7 @@ export const Islas: React.FC = () => {
   return <AbsoluteFill style={{background: '#02030c', overflow: 'hidden'}}><style>{CSS}</style><Audio src={staticFile('islas.wav')} />
     <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{fontFamily: 'PoppinsLocal', position: 'absolute'}}><Defs /><g transform={`translate(${540 + tx} ${1060 + 5 * S(frame / 21)}) scale(${z}) translate(-540 -1060)`}>{B[b][1](t, d)}</g><rect width={W} height={H} fill="url(#vig)" opacity={0.75} /></svg>
     <AbsoluteFill style={{background: 'linear-gradient(#0007, transparent 27%)'}} />
-    {i === 8 && f >= a ? <div style={{position: 'absolute', left: 190, right: 190, top: 1440, background: '#060c1fee', borderRadius: 28, padding: '22px 30px', textAlign: 'center', color: '#fff', fontFamily: 'PoppinsLocal', scale: String(pop(f, a))}}><div style={{fontSize: 46, fontWeight: 900}}>@jovaduarterueda</div><div style={{fontSize: 34, fontWeight: 600, margin: '4px 0 18px'}}>Videos nuevos todos los días</div><div style={{scale: String(1 - 0.1 * Math.max(0, 1 - Math.abs(f - tap) / 5)), background: on ? '#ffffff2e' : '#1d9bf0', borderRadius: 20, padding: '15px 0', fontSize: 48, fontWeight: 900}}>{on ? 'Siguiendo ✓' : 'Seguir'}</div></div> : null}
+    {i === 8 && f >= a ? <div style={{position: 'absolute', left: 190, right: 190, top: 1440, background: '#060c1fee', borderRadius: 28, padding: '22px 30px', textAlign: 'center', color: '#fff', fontFamily: 'PoppinsLocal', scale: String(pop(f, a))}}><div style={{fontSize: 46, fontWeight: 900}}>{red().cuenta}</div><div style={{fontSize: 34, fontWeight: 600, margin: '4px 0 18px'}}>Videos nuevos todos los días</div><div style={{scale: String(1 - 0.1 * Math.max(0, 1 - Math.abs(f - tap) / 5)), background: on ? '#ffffff2e' : '#1d9bf0', borderRadius: 20, padding: '15px 0', fontSize: 48, fontWeight: 900}}>{on ? red().hecho : red().boton}</div></div> : null}
     <Caps words={data.scenes[i].words} f={f} keys={KEYS} norm={norm} />
   </AbsoluteFill>;
 };

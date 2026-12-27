@@ -1,3 +1,4 @@
+import {red} from './red';
 import React, {useLayoutEffect, useRef} from 'react';
 import {AbsoluteFill, Audio, Composition, interpolate, random, staticFile, useCurrentFrame} from 'remotion';
 import data from './pulpo.json';
@@ -54,9 +55,9 @@ const Overlay: React.FC<{scene: number; f: number}> = ({scene, f}) => {
     const a = wordAt(4, 'recuerda'), tap = a + 26, on = f >= tap;
     const press = interpolate(f, [tap - 5, tap, tap + 6], [1, 0.88, 1], cl);
     return <Pop f={f} at={a} out={9999} style={{...glass, left: 170, right: 170, top: 1270, padding: '34px 30px'}}>
-      <div style={{fontSize: 46, fontWeight: 900}}>@jovaduarterueda</div>
+      <div style={{fontSize: 46, fontWeight: 900}}>{red().cuenta}</div>
       <div style={{fontSize: 36, margin: '6px 0 24px'}}>Más animales por dentro</div>
-      <div style={{scale: String(press), background: on ? '#ffffff2e' : '#1d9bf0', borderRadius: 22, padding: '18px 0', fontSize: 50, fontWeight: 900}}>{on ? 'Siguiendo ✓' : 'Seguir'}</div>
+      <div style={{scale: String(press), background: on ? '#ffffff2e' : '#1d9bf0', borderRadius: 22, padding: '18px 0', fontSize: 50, fontWeight: 900}}>{on ? red().hecho : red().boton}</div>
     </Pop>;
   }
   return null;

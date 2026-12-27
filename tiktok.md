@@ -1,5 +1,20 @@
 # Textos para TikTok
 
+## Pulpo
+Tiene 3 corazones, sangre azul y casi piensa con los brazos 🐙💙 ¿Cuál dato no sabías?
+Sígueme para más videos. Fuente: Smithsonian Magazine.
+#pulpo #animales #datoscuriosos #sabiasque #parati
+
+## Elefante
+Una nariz sin huesos que levanta más de 300 kilos… y también un nacho sin romperlo 🐘🤯 ¿Qué harías tú con una trompa?
+Sígueme para más videos. Fuentes: Georgia Tech (2021), Current Biology (2023) y Scholastic Science World.
+#elefante #animales #datoscuriosos #sabiasque #parati
+
+## Países bajo el mar
+¿Por qué un país entero está haciendo las maletas? 🧳🌊 Si el tuyo desapareciera, ¿qué salvarías primero?
+Sígueme para más videos. El orden no es un ranking oficial. Fuentes: NASA, Banco Mundial, Devpolicy, National Geographic, Smithsonian, RNZ, Fundación Thomson Reuters y Gobierno de Bahamas (ONU).
+#geografia #paises #datoscuriosos #sabiasque #parati
+
 ## La Llorona (listos/llorona-final.mp4)
 Si la oyes llorar cerca del río… no te acerques 😱 ¿Abres la puerta o apagas la luz?
 Sígueme para más videos. Leyenda popular; hay muchas versiones. Fuentes: Radio Nacional de Colombia, Canal Trece y Biblioteca del Congreso de EE. UU.

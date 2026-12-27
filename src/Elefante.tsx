@@ -1,3 +1,4 @@
+import {red} from './red';
 import React, {useLayoutEffect, useRef} from 'react';
 import {AbsoluteFill, Audio, Composition, interpolate, staticFile, useCurrentFrame} from 'remotion';
 import data from './elefante.json';
@@ -29,7 +30,7 @@ export const Elefante: React.FC = () => {
     {i === 1 ? <Pop f={f} a={at(1, 'noventa') - 4} b={D} style={y}><Stat big={`≈ ${n(at(1, 'noventa') - 4, 26, 90000)}`} small="haces de músculo (estimación)" src="Current Biology, 2023" col="#ffb3a4" /></Pop> : null}
     {i === 2 ? <Pop f={f} a={at(2, 'nacho')} b={D} style={y}><Stat big="Intacto" small="gracias a la succión" src="Georgia Tech, 2021" col="#ffd84d" /></Pop> : null}
     {i === 3 ? <Pop f={f} a={at(3, 'tres') - 4} b={at(3, 'luego')} style={y}><Stat big="3 litros" small="por segundo; guarda hasta 5,5 L" src="Georgia Tech, 2021" /></Pop> : null}
-    {i === 4 ? <Pop f={f} a={a4} b={9999} style={{top: 1230}}><div style={{...box, width: 660}}><div style={{fontSize: 46, fontWeight: 900}}>@jovaduarterueda</div><div style={{fontSize: 36, fontWeight: 600, margin: '6px 0 22px'}}>Animales por dentro</div><div style={{scale: String(interpolate(f, [tap - 5, tap, tap + 6], [1, 0.88, 1], cl)), background: on ? '#ffffff2e' : '#1d9bf0', borderRadius: 22, padding: '18px 0', fontSize: 50, fontWeight: 900}}>{on ? 'Siguiendo ✓' : 'Seguir'}</div></div></Pop> : null}
+    {i === 4 ? <Pop f={f} a={a4} b={9999} style={{top: 1230}}><div style={{...box, width: 660}}><div style={{fontSize: 46, fontWeight: 900}}>{red().cuenta}</div><div style={{fontSize: 36, fontWeight: 600, margin: '6px 0 22px'}}>Animales por dentro</div><div style={{scale: String(interpolate(f, [tap - 5, tap, tap + 6], [1, 0.88, 1], cl)), background: on ? '#ffffff2e' : '#1d9bf0', borderRadius: 22, padding: '18px 0', fontSize: 50, fontWeight: 900}}>{on ? red().hecho : red().boton}</div></div></Pop> : null}
     <div style={{position: 'absolute', top: 270, left: 90, right: 90, textAlign: 'center', fontSize: 70, lineHeight: 1.22, textShadow: '0 4px 24px #000c, 0 0 8px #000b'}}>{g.map((w, q) => { const p = interpolate(f - w.s, [-1, 5], [0, 1], cl), key = KEY.has(norm(w.t)); return <span key={q} style={{display: 'inline-block', marginRight: 18, opacity: p, translate: `0 ${(1 - p) * 26}px`, filter: `blur(${(1 - p) * 10}px)`, fontWeight: key ? 900 : 600, color: key ? '#ffd84d' : '#fff'}}>{w.t}</span>; })}</div>
   </AbsoluteFill>;
 };

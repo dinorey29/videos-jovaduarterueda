@@ -55,3 +55,8 @@ Referencias: tiktok.com/@dateunshortxtra/video/7717727176979647752 (calamares, 5
 - Historias y leyendas: 3D con luz de cine (three.js): atardecer y noche, luna, sombras largas, brillo de fuego, niebla, personajes propios de ojos grandes con gestos, primeros planos y planos abiertos, una idea visual por frase. Subtítulo pequeño: palabra actual en blanco y las anteriores en gris.
 - Música según el tema de cada video (estilo propio en `tools/audio_serie.py`) y que cambie de intensidad con la historia.
 - Contraseñas: nunca pedirlas ni usarlas. TikTok solo con conexión oficial autorizada por el dueño.
+
+## TikTok y YouTube (por Buffer)
+- El usuario aprobó (26 dic 2026) publicar también en TikTok @jovanny.cuentos y YouTube "Jovanny Vlogs" los mismos videos del calendario, a la misma hora que en Instagram.
+- Cada red lleva su nombre en la tarjeta final: `tools/version_red.sh COMPOSICION id tiktok|youtube` (parte de `listos/`, crea `out/id-red.mp4`; copiar a `redes/` y subir a GitHub). Para varios a la vez: `npx remotion bundle` una vez y `PAQUETE=carpeta`.
+- Luego `upload_asset` con el enlace raw de GitHub y `create_post` (automatic, customScheduled, isAiGenerated true, YouTube short, público, no para niños). Textos: `tiktok.md` y `youtube.md`. Máximo 10 programados por red en el plan gratis.
