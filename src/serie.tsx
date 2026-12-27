@@ -17,7 +17,7 @@ export const Bolt: React.FC<{x: number; y: number; s?: number; on: boolean}> = (
 export const make = (id: string, data: Data, beats: Beat[][], keys: string) => {
   const KEYS = new Set(keys.split(' ')), T = beats.map((b, i) => b.map((q) => q[0] === 0 ? 0 : at(data, i, q[0], q[2])));
   const last = data.scenes.length - 1, a = at(data, last, 'recuerda'), tap = a + 26;
-  const C: React.FC<{starts?: number[]}> = () => {
+  const C: React.FC<{starts?: number[]; cuenta?: string; boton?: string; hecho?: string}> = ({cuenta = '@jovaduarterueda', boton = 'Seguir', hecho = 'Siguiendo ✓'}) => {
     const frame = useCurrentFrame(); let i = 0; data.scenes.forEach((s, k) => { if (frame >= s.from_) i = k; });
     const f = frame - data.scenes[i].from_, D = data.scenes[i].dur; let b = 0; T[i].forEach((q, k) => { if (f >= q - 1) b = k; });
     const t0 = Math.max(0, T[i][b] - 1), t = f - t0, d = (T[i][b + 1] ?? D) - t0, dir = (i * 3 + b) % 4, k = t / d, on = f >= tap;
@@ -25,7 +25,7 @@ export const make = (id: string, data: Data, beats: Beat[][], keys: string) => {
     return <AbsoluteFill style={{background: '#02030c', overflow: 'hidden'}}><style>{CSS}</style><Audio src={staticFile(`${id.toLowerCase()}.wav`)} />
       <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{fontFamily: 'PoppinsLocal', position: 'absolute'}}><Defs /><g transform={`translate(${540 + tx} ${1060 + 5 * S(frame / 21)}) scale(${z}) translate(-540 -1060)`}>{beats[i][b][1](t, d)}</g><rect width={W} height={H} fill="url(#vig)" opacity={0.75} /></svg>
       <AbsoluteFill style={{background: 'linear-gradient(#0007, transparent 27%)'}} />
-      {i === last && f >= a ? <div style={{position: 'absolute', left: 190, right: 190, top: 1440, background: '#060c1fee', borderRadius: 28, padding: '22px 30px', textAlign: 'center', color: '#fff', fontFamily: 'PoppinsLocal', scale: String(pop(f, a))}}><div style={{fontSize: 46, fontWeight: 900}}>@jovaduarterueda</div><div style={{fontSize: 34, fontWeight: 600, margin: '4px 0 18px'}}>Videos nuevos todos los días</div><div style={{scale: String(1 - 0.1 * Math.max(0, 1 - Math.abs(f - tap) / 5)), background: on ? '#ffffff2e' : '#1d9bf0', borderRadius: 20, padding: '15px 0', fontSize: 48, fontWeight: 900}}>{on ? 'Siguiendo ✓' : 'Seguir'}</div></div> : null}
+      {i === last && f >= a ? <div style={{position: 'absolute', left: 190, right: 190, top: 1440, background: '#060c1fee', borderRadius: 28, padding: '22px 30px', textAlign: 'center', color: '#fff', fontFamily: 'PoppinsLocal', scale: String(pop(f, a))}}><div style={{fontSize: 46, fontWeight: 900}}>{cuenta}</div><div style={{fontSize: 34, fontWeight: 600, margin: '4px 0 18px'}}>Videos nuevos todos los días</div><div style={{scale: String(1 - 0.1 * Math.max(0, 1 - Math.abs(f - tap) / 5)), background: on ? '#ffffff2e' : '#1d9bf0', borderRadius: 20, padding: '15px 0', fontSize: 48, fontWeight: 900}}>{on ? hecho : boton}</div></div> : null}
       <Caps words={data.scenes[i].words} f={f} keys={KEYS} norm={norm} />
     </AbsoluteFill>;
   };

@@ -20,7 +20,7 @@ export const make60 = (id: string, data: Data, beats: Beat60[][], keys: string) 
   T.forEach((t, i) => t.forEach((q, k) => { if (k && q <= t[k - 1]) throw new Error(`orden de escenas en la frase ${i}, escena ${k}`); }));
   const last = data.scenes.length - 1, a = at(data, last, 'recuerda'), tap = a + 26;
   const all = beats.flatMap((b, i) => b.map((q, k) => ({i, k, en: (q[2] ?? 'cut') as Enter, t0: data.scenes[i].from_ + Math.max(0, T[i][k] - 1), draw: q[1]})));
-  const C: React.FC<{starts?: number[]}> = () => {
+  const C: React.FC<{starts?: number[]; cuenta?: string; boton?: string; hecho?: string}> = ({cuenta = '@jovaduarterueda', boton = 'Seguir', hecho = 'Siguiendo ✓'}) => {
     const fr = useCurrentFrame() / 2; let n = 0; all.forEach((q, k) => { if (fr >= q.t0) n = k; });
     const q = all[n], nx = all[n + 1], t = fr - q.t0, d = (nx ? nx.t0 : data.total) - q.t0;
     let si = 0; data.scenes.forEach((s, k) => { if (fr >= s.from_) si = k; }); const fs = fr - data.scenes[si].from_, fl = fr - data.scenes[last].from_, on = fl >= tap;
@@ -31,7 +31,7 @@ export const make60 = (id: string, data: Data, beats: Beat60[][], keys: string) 
     return <AbsoluteFill style={{background: '#02030c', overflow: 'hidden'}}><style>{CSS}</style><Audio src={staticFile(`${id.toLowerCase()}.wav`)} />
       <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{fontFamily: 'PoppinsLocal', position: 'absolute'}}><Defs /><Defs60 /><g transform={`translate(${540 + px + 6 * S(fr / 26)} ${1000 + py + 7 * S(fr / 33)}) rotate(${0.35 * S(fr / 41)}) scale(${z}) translate(-540 -1000)`}>{q.draw(t, d)}</g><Streaks v={e > x ? v : vn} k={kk} f={t} /><rect width={W} height={H} fill="url(#vig)" opacity={0.8} /></svg>
       <AbsoluteFill style={{background: 'linear-gradient(#000a, #0005 18%, transparent 29%)'}} />
-      {fl >= a ? <div style={{position: 'absolute', left: 190, right: 190, top: 1440, background: '#060c1fee', borderRadius: 28, padding: '22px 30px', textAlign: 'center', color: '#fff', fontFamily: 'PoppinsLocal', scale: String(spr(fl, a))}}><div style={{fontSize: 46, fontWeight: 900}}>@jovaduarterueda</div><div style={{fontSize: 34, fontWeight: 600, margin: '4px 0 18px'}}>Videos nuevos todos los días</div><div style={{scale: String(1 - 0.1 * Math.max(0, 1 - Math.abs(fl - tap) / 5)), background: on ? '#ffffff2e' : '#1d9bf0', borderRadius: 20, padding: '15px 0', fontSize: 48, fontWeight: 900}}>{on ? 'Siguiendo ✓' : 'Seguir'}</div></div> : null}
+      {fl >= a ? <div style={{position: 'absolute', left: 190, right: 190, top: 1440, background: '#060c1fee', borderRadius: 28, padding: '22px 30px', textAlign: 'center', color: '#fff', fontFamily: 'PoppinsLocal', scale: String(spr(fl, a))}}><div style={{fontSize: 46, fontWeight: 900}}>{cuenta}</div><div style={{fontSize: 34, fontWeight: 600, margin: '4px 0 18px'}}>Videos nuevos todos los días</div><div style={{scale: String(1 - 0.1 * Math.max(0, 1 - Math.abs(fl - tap) / 5)), background: on ? '#ffffff2e' : '#1d9bf0', borderRadius: 20, padding: '15px 0', fontSize: 48, fontWeight: 900}}>{on ? hecho : boton}</div></div> : null}
       <Caps60 words={data.scenes[si].words} f={fs} keys={KEYS} />
     </AbsoluteFill>;
   };
