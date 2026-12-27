@@ -76,3 +76,4 @@ Referencias: tiktok.com/@dateunshortxtra/video/7717727176979647752 (calamares, 5
 - Ahorrar tokens: reutilizar piezas de `kit.tsx` y de videos anteriores, leer solo lo necesario, una hoja de muestras antes del render y una después.
 - El usuario aprobó la luz de `out/prueba-luz.mp4` ("me encanta ese formato", 26 dic 2026): dejar la intensidad de `src/luz.tsx` como está y usarla en todos los videos nuevos, desde el del tábano (29 dic).
 - Marca de agua `@jovannyduarte01` en todos los videos nuevos (pedido el 26 dic 2026): `src/marca.tsx`. `make60` la pone sola; si un video usa otra base, agregar `<Marca />`. Va igual en Instagram, TikTok y YouTube.
+- YouTube por Buffer: solo admite 1 video por día (error visto el 27 dic 2026). Elegir el mejor del día y mandar al usuario el archivo y el texto del otro para que lo suba a mano. Vistas del 26 dic en YouTube: pulpo 2:52 p. m. 1.310, islas 4:41 p. m. 1.255, elefante 5:22 p. m. 1.477, Mohán 6:44 p. m. 6.
