@@ -90,3 +90,7 @@ Referencias: tiktok.com/@dateunshortxtra/video/7717727176979647752 (calamares, 5
 - META del usuario (27 dic, noche): 26 VIDEOS POR SEMANA EN INSTAGRAM. Lunes a viernes 4 (10:00 animales, 12:30 tendencia lun/mié/vie o corto mar/jue, 15:00 corto, 18:00 leyenda); sábado y domingo 3 (10:00, 15:00, 18:00). Excepción: el 31 dic la Madremonte va a las 14:30 y hace de video de la tarde. Los cortos duran 30 a 40 segundos y reutilizan piezas. En TikTok salen los mismos; en YouTube sigue uno al día. No bajar la calidad ni saltarse la revisión para cumplir el número: si uno no alcanza, avisar.
 - Subir videos a GitHub (28 dic): el `git push` normal se queda atascado; usar `git -c http.postBuffer=157286400 push`. Voz en un contenedor nuevo: `pip install qwen-tts librosa soundfile` (torch desde PyPI, download.pytorch.org está bloqueado) y el modelo `Qwen/Qwen3-TTS-12Hz-1.7B-Base`; tarda unos 3 minutos. Video de 40 s: unos 6 minutos con `remotion bundle` y 4 partes en paralelo.
 - Si una escena entra de lado o desde abajo, los suelos y fondos deben pasar 450 px de cada borde, también la caja de `Vol`; si no, se ve el corte.
+
+## Videos de Temu
+- Antes de editar o publicar un video de Temu, leer `temu.md` (códigos, requisitos obligatorios y lo que falta). Sus reglas mandan en el orden del cierre.
+- Efectos y fondos de apoyo del usuario: ver `recursos.md` (qué se puede usar y qué no).
