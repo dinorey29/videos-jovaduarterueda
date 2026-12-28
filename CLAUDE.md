@@ -93,3 +93,4 @@ Referencias: tiktok.com/@dateunshortxtra/video/7717727176979647752 (calamares, 5
 
 ## Videos de Temu
 - Antes de editar o publicar un video de Temu, leer `temu.md` (códigos, requisitos obligatorios y lo que falta). Sus reglas mandan en el orden del cierre.
+- Efectos y fondos de apoyo del usuario: ver `recursos.md` (qué se puede usar y qué no).
