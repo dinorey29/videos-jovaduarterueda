@@ -1,3 +1,4 @@
+import {PatasolaV} from './Patasola';
 import { MyComposition } from "./Composition";
 import { PortadaStill } from "./Portada";
 import { MarComposition } from "./Mar";
@@ -28,6 +29,7 @@ export const RemotionRoot: React.FC = () => {
       <Mapa.Comp />
       <PruebaLuz />
       <RanaV.Comp />
+      <PatasolaV.Comp />
     </>
   );
 };

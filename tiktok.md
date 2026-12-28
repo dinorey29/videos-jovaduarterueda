@@ -43,3 +43,8 @@ El mapa de tu colegio te mintió toda la vida 🗺️🤯 ¿Qué país comparo a
 
 ## La rana que se congela y revive (listos/rana-final.mp4)
 Se congela, su corazón se detiene… y vuelve a la vida 🐸❄️ ¿Tú aguantarías? #rana #animales #alaska #curiosidades #sabiasque
+
+## La Patasola (29 dic, 6:00 p. m.)
+Si ves una sola huella en el monte… no la sigas 👣😱 ¿La seguirías o saldrías corriendo?
+Leyenda popular; cada región la cuenta distinto. Fuentes: Radio Nacional de Colombia, Colombia.com y Centro Virtual Cervantes.
+#patasola #leyendascolombianas #terror #colombia #parati

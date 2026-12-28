@@ -79,3 +79,11 @@ La rana de la madera pasa el invierno congelada: su corazón se detiene y en pri
 Suscríbete para más videos todos los días.
 Fuentes: Larson y otros (Journal of Experimental Biology, 2014), Servicio de Parques Nacionales de EE. UU., National Geographic y PBS NOVA.
 #rana #animales #curiosidades #ciencia #alaska
+
+## La Patasola
+Título: La Patasola: si ves UNA sola huella, no la sigas 👣😱 #shorts
+La leyenda de la Patasola, la mujer de una sola pierna que camina con la pezuña al revés para que te pierdas.
+¿Tú seguirías la huella o saldrías corriendo? Te leo 👇
+Suscríbete para más videos todos los días.
+Leyenda popular; cada región la cuenta distinto. Fuentes: Radio Nacional de Colombia, Colombia.com y Centro Virtual Cervantes.
+#patasola #leyendas #colombia #mitosyleyendas #terror
