@@ -90,3 +90,12 @@ Referencias: tiktok.com/@dateunshortxtra/video/7717727176979647752 (calamares, 5
 - META del usuario (27 dic, noche): 26 VIDEOS POR SEMANA EN INSTAGRAM. Lunes a viernes 4 (10:00 animales, 12:30 tendencia lun/mié/vie o corto mar/jue, 15:00 corto, 18:00 leyenda); sábado y domingo 3 (10:00, 15:00, 18:00). Excepción: el 31 dic la Madremonte va a las 14:30 y hace de video de la tarde. Los cortos duran 30 a 40 segundos y reutilizan piezas. En TikTok salen los mismos; en YouTube sigue uno al día. No bajar la calidad ni saltarse la revisión para cumplir el número: si uno no alcanza, avisar.
 - Subir videos a GitHub (28 dic): el `git push` normal se queda atascado; usar `git -c http.postBuffer=157286400 push`. Voz en un contenedor nuevo: `pip install qwen-tts librosa soundfile` (torch desde PyPI, download.pytorch.org está bloqueado) y el modelo `Qwen/Qwen3-TTS-12Hz-1.7B-Base`; tarda unos 3 minutos. Video de 40 s: unos 6 minutos con `remotion bundle` y 4 partes en paralelo.
 - Si una escena entra de lado o desde abajo, los suelos y fondos deben pasar 450 px de cada borde, también la caja de `Vol`; si no, se ve el corte.
+
+## Meta: SEGUIDORES (pedido por el usuario el 28 dic 2026; guía para guiones nuevos)
+- Punto de partida 28 dic, 9:30 a. m.: Instagram 803 seguidores. Me gusta: Mohán 63, países bajo el mar 54, Llorona 23, pulpo 12, rana 11, elefante 5. YouTube: todos entre 1.198 y 1.531 vistas. TikTok: 0 a 3 vistas (dato del 27 dic, 7 p. m.): problema de la cuenta, no del tema.
+- Primeros 2 segundos: la acción más fuerte ya en pantalla y una frase que dé miedo o afecte a la persona ("tú", "tu casa", "tu país"). Nada de presentaciones.
+- Leyendas: serie "Leyendas de Colombia", con número en pantalla. Antes de la despedida, adelantar la siguiente en una frase ("mañana: el que silba cuando está cerca") y luego "recuerda seguirme para más videos". Solo prometer lo que está en el calendario.
+- Mundo: elegir temas con peligro o que toquen a Colombia; evitar listas de datos sin historia.
+- Animales: 30 a 45 segundos, un solo misterio, contado como "qué te pasaría a ti".
+- Cada video lleva una razón para compartirlo ("mándaselo a alguien que...") y una pregunta fácil de contestar, en el texto de la publicación.
+- Revisar cada lunes seguidores, me gusta, vistas y tiempo visto, y cambiar los temas flojos por los que funcionan. Son pocos videos: tratar las conclusiones como pistas.
