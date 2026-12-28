@@ -48,3 +48,8 @@ Se congela, su corazón se detiene… y vuelve a la vida 🐸❄️ ¿Tú aguant
 Si ves una sola huella en el monte… no la sigas 👣😱 ¿La seguirías o saldrías corriendo?
 Leyenda popular; cada región la cuenta distinto. Fuentes: Radio Nacional de Colombia, Colombia.com y Centro Virtual Cervantes.
 #patasola #leyendascolombianas #terror #colombia #parati
+
+## Dos islas con un día de diferencia (diomedes)
+Desde esta isla puedes ver el mañana 🏝️⏰ ¿Tú irías a ayer o a mañana?
+Islas Diómedes: 21 horas de diferencia en invierno y 20 en verano. Fuentes: NASA Earth Observatory y USGS.
+#curiosidades #geografia #sabiasque #mapas #parati
