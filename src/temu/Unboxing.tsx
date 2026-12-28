@@ -83,7 +83,7 @@ const Foto: React.FC<{f: number; d: number; v: string; i: number}> = ({f, d, v, 
   return <>
     <AbsoluteFill style={{background: '#000', opacity: 0.5 * (1 - k) * Math.min(1, f / 5)}} />
     <div style={{position: 'absolute', left: x - w / 2, top: y, width: w, transform: `translateY(-50%) translateY(${(1 - e) * 900}px) scale(${o}) rotate(${(izq ? -3 : 3) * (1 - 0.3 * k) + (1 - e) * 20}deg)`, background: '#fff', padding: 14, borderRadius: 34, boxSizing: 'border-box', boxShadow: '0 26px 70px #000b'}}>
-      <Img src={staticFile(`temu/${v}.jpg`)} style={{width: '100%', maxHeight: 820 - 420 * k, objectFit: 'cover', borderRadius: 24, display: 'block'}} />
+      <Img src={staticFile(`temu/${v}.jpg`)} style={{width: '100%', maxHeight: 740 - 340 * k, objectFit: 'cover', borderRadius: 24, display: 'block'}} />
       <div style={{position: 'absolute', left: 0, right: 0, bottom: -26 + 6 * k, display: 'flex', justifyContent: 'center'}}><span style={{background: NAR, color: '#fff', fontWeight: 900, fontSize: 40 - 16 * k, borderRadius: 99, padding: '6px 26px'}}>FOTO DE LA TIENDA</span></div>
     </div>
     {f < 3 && <AbsoluteFill style={{background: '#fff', opacity: 0.55 - f * 0.18}} />}

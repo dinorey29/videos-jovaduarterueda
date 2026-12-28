@@ -48,3 +48,8 @@ Un solo código por video, con SU beneficio y SU aviso legal, salvo que el usuar
 - SIEMPRE revisar que no se lea la etiqueta del paquete: tiene nombre, dirección y teléfono del usuario.
 - La cámara frontal graba en espejo: voltear.
 - Los videos y audios originales no se suben a GitHub.
+
+## Limpieza de la pared (pedido el 28 dic 2026)
+- El usuario quiere la pared limpia, sin manchas, pero con su color y su luz naturales. NO blanquearla.
+- Programas en `tools/temu/pared/`: `alin.py` (fotograma medio por toma), `alin2.py`/`al3.py`/`junta.py` (alinear con la referencia) y `limpia.py` (quitar manchas). Correr con `OPENBLAS_NUM_THREADS=1` y procesos separados: con `Pool` se queda pegado.
+- La referencia es un momento donde se agacha y se ve la pared entera (IMG_9843, segundos 59,6 a 62).
