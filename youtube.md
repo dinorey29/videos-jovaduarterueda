@@ -87,3 +87,11 @@ La leyenda de la Patasola, la mujer de una sola pierna que camina con la pezuña
 Suscríbete para más videos todos los días.
 Leyenda popular; cada región la cuenta distinto. Fuentes: Radio Nacional de Colombia, Colombia.com y Centro Virtual Cervantes.
 #patasola #leyendas #colombia #mitosyleyendas #terror
+
+## El hueco de la Gran Pirámide
+Título: Hay un HUECO GIGANTE en la Gran Pirámide y nadie sabe para qué sirve 😳 #shorts
+Mide al menos 30 metros, lo descubrieron en 2017 con muones y ahora lo investigan con sonido.
+¿Cámara secreta o un espacio para aliviar el peso? Te leo 👇
+Suscríbete para más videos todos los días.
+Fuentes: ScanPyramids (Nature, 2017), Ministerio de Turismo y Antigüedades de Egipto, Arab News y Egypt Independent (2026).
+#egipto #piramides #misterio #curiosidades

@@ -1,3 +1,4 @@
+import {PiramideV} from './Piramide';
 import {DiomedesV} from './Diomedes';
 import {PatasolaV} from './Patasola';
 import { MyComposition } from "./Composition";
@@ -30,6 +31,7 @@ export const RemotionRoot: React.FC = () => {
       <Mapa.Comp />
       <PruebaLuz />
       <RanaV.Comp />
+      <PiramideV.Comp />
       <PatasolaV.Comp />
       <DiomedesV.Comp />
     </>

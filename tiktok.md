@@ -53,3 +53,8 @@ Leyenda popular; cada región la cuenta distinto. Fuentes: Radio Nacional de Col
 Desde esta isla puedes ver el mañana 🏝️⏰ ¿Tú irías a ayer o a mañana?
 Islas Diómedes: 21 horas de diferencia en invierno y 20 en verano. Fuentes: NASA Earth Observatory y USGS.
 #curiosidades #geografia #sabiasque #mapas #parati
+
+## El hueco de la Gran Pirámide (piramide)
+Hay un hueco gigante dentro de la Gran Pirámide y nadie sabe para qué sirve 😳🔺 ¿Tú qué crees que es?
+Fuentes: ScanPyramids (Nature, 2017), Ministerio de Antigüedades de Egipto, Arab News y Egypt Independent.
+#egipto #piramides #misterio #curiosidades #parati
