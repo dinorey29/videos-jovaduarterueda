@@ -26,6 +26,7 @@ def refs():
     f=fondo(b,11)
     # mapa de correccion: cuanto mas clara/limpia debe quedar cada zona (proporcion)
     zona=cv2.GaussianBlur((base*1.).astype(np.float32),(0,0),2)*P*(1-A)
+    zona*=ss(cv2.distanceTransform(1-silla,cv2.DIST_L2,5),0,130)  # sin borde visible junto a la silla
     cv2.imwrite('w/limpio.jpg',np.hstack([w,w*(1-zona[...,None])+f*zona[...,None]])[OY:OY+1100])
     return w,f,zona
 class Limpia(B):
