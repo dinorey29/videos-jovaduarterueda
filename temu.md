@@ -10,7 +10,7 @@ Sacado de 3 grabaciones de pantalla del usuario (28 dic 2026). Los códigos son 
 | alb525285 | Regalos a $0 | Dice "Solo usuarios de la aplicación" |
 | ind419826 | Invitar creadores al equipo (campaña "Únete a mi equipo") | Creadores |
 
-Un solo código por video, con SU beneficio y SU aviso legal. No mezclarlos.
+Un solo código por video, con SU beneficio y SU aviso legal, salvo que el usuario pida varios.
 
 ## Obligatorio
 1. Código y beneficio visibles DURANTE TODO el video: "Busca el código X para [beneficio] en la aplicación TEMU".
@@ -40,3 +40,11 @@ Un solo código por video, con SU beneficio y SU aviso legal. No mezclarlos.
 - Usar los videos reales del usuario; no cambiar cómo se ve o funciona el producto.
 - "Recuerda seguirme para más videos" va ANTES de los últimos 5 segundos.
 - Pendiente: la pestaña "Qué no hacer" no se vio en las grabaciones.
+
+## Unboxing del 28 dic 2026 (13 productos, 2 partes)
+- El usuario pidió: sobre todo las partes donde habla, fotos de la tienda cuando muestra cada cosa, subtítulos dinámicos (blanco grueso y palabra clave cursiva amarilla y naranja, como sus plantillas), gráficos, mucho ritmo, clics y otros sonidos, buscador animado al decir el código, y "like para la parte 2".
+- Usa dos códigos a la vez porque el usuario lo pidió: ind419826 y alb525285.
+- Pasos (`tools/temu/`, rutas de trabajo dentro de cada archivo): `tr.py` transcribe, `cortes.py` elige tomas y quita silencios, `track.py` y `blur.py` tapan la etiqueta de envío, `base.py` corta (poner salto de línea entre las listas de trabajos), `eventos.py` ancla gráficos a palabras, `mezcla.py` hace el audio, `src/temu/Unboxing.tsx` dibuja (Temu1 y Temu2).
+- SIEMPRE revisar que no se lea la etiqueta del paquete: tiene nombre, dirección y teléfono del usuario.
+- La cámara frontal graba en espejo: voltear.
+- Los videos y audios originales no se suben a GitHub.

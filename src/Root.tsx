@@ -1,3 +1,4 @@
+import {TemuV} from './temu/Unboxing';
 import {PiramideV} from './Piramide';
 import {DiomedesV} from './Diomedes';
 import {PatasolaV} from './Patasola';
@@ -18,6 +19,7 @@ import { RanaV } from "./Rana";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <TemuV />
       <MyComposition />
       <PortadaStill />
       <MarComposition />

@@ -9,6 +9,7 @@
   },
   "private": true,
   "dependencies": {
+    "@fontsource/lobster": "^6.0.1",
     "@fontsource/poppins": "6.0.0",
     "@remotion/cli": "4.0.551",
     "@types/three": "0.188.0",
