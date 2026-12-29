@@ -76,9 +76,9 @@ const Titulo: React.FC<{f: number; d: number; v: [number, string, string]}> = ({
 };
 
 // la foto entra grande y luego se guarda en la esquina
-const Foto: React.FC<{f: number; d: number; v: string; i: number}> = ({f, d, v, i}) => {
+const Foto: React.FC<{f: number; d: number; v: string; i: number; lado?: string}> = ({f, d, v, i, lado}) => {
   const e = sp(f, 12), k = interpolate(f, [30, 40], [0, 1], {...cl, easing: (x) => x * x * (3 - 2 * x)}), o = sale(f, d);
-  const w = 800 - 420 * k, izq = i % 2 === 0;
+  const w = 800 - 420 * k, izq = lado ? lado === 'izq' : i % 2 !== 0; // lados cambiados: el video va como se grabó (espejo)
   const x = 540 + (izq ? -300 : 300) * k, y = 850 - 235 * k;
   return <>
     <AbsoluteFill style={{background: '#000', opacity: 0.5 * (1 - k) * Math.min(1, f / 5)}} />
@@ -90,9 +90,9 @@ const Foto: React.FC<{f: number; d: number; v: string; i: number}> = ({f, d, v, 
   </>;
 };
 
-const Emoji: React.FC<{f: number; d: number; v: string; i: number}> = ({f, d, v, i}) => {
-  const e = sp(f, 7), o = sale(f, d), x = i % 2 ? 850 : 60;
-  return <div style={{position: 'absolute', left: x, top: 425 - 10 * Math.sin(f / 4), fontSize: 170, lineHeight: 1, transform: `scale(${e * o}) rotate(${10 * Math.sin(f / 3)}deg)`, filter: 'drop-shadow(0 12px 16px #0007)'}}>{v}</div>;
+const Emoji: React.FC<{f: number; d: number; v: string; i: number; bajo: boolean}> = ({f, d, v, i, bajo}) => {
+  const e = sp(f, 7), o = sale(f, d), x = bajo || i % 2 === 0 ? 850 : 60;
+  return <div style={{position: 'absolute', left: x, top: (bajo ? 610 : 425) - 10 * Math.sin(f / 4), fontSize: 170, lineHeight: 1, transform: `scale(${e * o}) rotate(${10 * Math.sin(f / 3)}deg)`, filter: 'drop-shadow(0 12px 16px #0007)'}}>{v}</div>;
 };
 const Sello: React.FC<{f: number; d: number; v: string}> = ({f, d, v}) => {
   const z = interpolate(f, [0, 5, 8], [3.2, 0.9, 1], cl), o = sale(f, d);
@@ -157,7 +157,7 @@ const Video: React.FC<{d: D; base: string; uno: boolean}> = ({d, base, uno}) => 
   return (
     <AbsoluteFill style={{background: '#000', fontFamily: 'Pop', overflow: 'hidden'}}>
       <style>{CSS}</style>
-      <AbsoluteFill style={{transform: `translate(${q * 14 * Math.sin(f * 3)}px,${q * 14 * Math.cos(f * 4)}px) scale(${z + q * 0.03})`, transformOrigin: '50% 56%'}}><OffthreadVideo muted src={staticFile(base)} style={{width: 1080, height: 1920}} /></AbsoluteFill>
+      <AbsoluteFill style={{transform: `translate(${q * 14 * Math.sin(f * 3)}px,${q * 14 * Math.cos(f * 4)}px) scale(${z + q * 0.03})`, transformOrigin: '50% 56%'}}><OffthreadVideo muted src={staticFile(base)} style={{width: 1080, height: 1920, transform: 'scaleX(-1)'}} /></AbsoluteFill>
       <AbsoluteFill style={{background: 'linear-gradient(#0006 0,#0000 22%,#0000 62%,#0007 100%)'}} />
       <div style={{position: 'absolute', top: 376, right: 66, fontWeight: 600, fontSize: 30, color: '#fff', opacity: 0.6, textShadow: '0 2px 6px #000b'}}>@jovannyduarte01</div>
       <div style={{position: 'absolute', top: 376, left: 66, fontWeight: 900, fontSize: 28, color: '#fff', background: '#0007', borderRadius: 10, padding: '2px 14px'}}>Publicidad</div>
@@ -166,8 +166,8 @@ const Video: React.FC<{d: D; base: string; uno: boolean}> = ({d, base, uno}) => 
         switch (e.t) {
           case 'search': return <Buscador {...p} />;
           case 'title': return <Titulo {...p} v={e.v as [number, string, string]} />;
-          case 'img': return <Foto {...p} v={e.v as string} i={e.n} />;
-          case 'emoji': return <Emoji {...p} v={e.v as string} i={e.n} />;
+          case 'img': return <Foto {...p} v={e.v as string} i={e.n} lado={(e as {lado?: string}).lado} />;
+          case 'emoji': return <Emoji {...p} v={e.v as string} i={e.n} bajo={d.ev.some((b) => b.t === 'badge' && e.f < b.f + b.d && b.f < e.f + e.d)} />;
           case 'stamp': return <Sello {...p} v={e.v as string} />;
           case 'aviso': return <Aviso {...p} v={e.v as string} />;
           case 'rec': return <Rec {...p} />;
