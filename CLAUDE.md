@@ -99,3 +99,6 @@ Referencias: tiktok.com/@dateunshortxtra/video/7717727176979647752 (calamares, 5
 - Animales: 30 a 45 segundos, un solo misterio, contado como "qué te pasaría a ti".
 - Cada video lleva una razón para compartirlo ("mándaselo a alguien que...") y una pregunta fácil de contestar, en el texto de la publicación.
 - Revisar cada lunes seguidores, me gusta, vistas y tiempo visto, y cambiar los temas flojos por los que funcionan. Son pocos videos: tratar las conclusiones como pistas.
+## Videos de Temu
+- Antes de editar o publicar un video de Temu, leer `temu.md` (códigos, requisitos obligatorios y lo que falta). Sus reglas mandan en el orden del cierre.
+- Efectos y fondos de apoyo del usuario: ver `recursos.md` (qué se puede usar y qué no).
