@@ -119,3 +119,11 @@ Una leyenda que nació en Puerto Rico en 1995. ¿Qué eran en realidad los cuerp
 Suscríbete para más videos todos los días.
 Es una leyenda y hay varias versiones. Fuentes: National Geographic, Live Science y Benjamin Radford.
 #chupacabras #leyendas #misterio #terror
+
+## Dos islas con un día de diferencia (listos/diomedes-final.mp4)
+Título: Desde esta isla puedes VER el mañana 🏝️⏰ #shorts
+Las islas Diómedes: una es de Estados Unidos y la otra de Rusia. Las separan unos 3,8 kilómetros y 21 horas en invierno (20 en verano).
+¿Tú a dónde irías: a ayer o a mañana? Te leo 👇
+Suscríbete para más videos todos los días.
+Fuentes: NASA Earth Observatory y USGS.
+#geografia #islas #curiosidades #sabiasque
