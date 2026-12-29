@@ -13,6 +13,9 @@ import { Universo } from "./Universo";
 import { Tortuga } from "./Tortuga";
 import { Mapa } from "./Mapa";
 import { PruebaLuz } from "./PruebaLuz";
+import { TabanoV } from "./Tabano";
+import { HieloV } from "./Hielo";
+import { ChupacabrasV } from "./Chupacabras";
 import { RanaV } from "./Rana";
 
 export const RemotionRoot: React.FC = () => {
@@ -34,6 +37,9 @@ export const RemotionRoot: React.FC = () => {
       <PiramideV.Comp />
       <PatasolaV.Comp />
       <DiomedesV.Comp />
+      <TabanoV.Comp />
+      <HieloV.Comp />
+      <ChupacabrasV.Comp />
     </>
   );
 };

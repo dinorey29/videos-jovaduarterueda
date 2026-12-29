@@ -95,3 +95,27 @@ Mide al menos 30 metros, lo descubrieron en 2017 con muones y ahora lo investiga
 Suscríbete para más videos todos los días.
 Fuentes: ScanPyramids (Nature, 2017), Ministerio de Turismo y Antigüedades de Egipto, Arab News y Egypt Independent (2026).
 #egipto #piramides #misterio #curiosidades
+
+## El tábano
+Título: Este insecto NO te pica: te CORTA la piel 😳🪰 #shorts
+Es el tábano. Solo muerde la hembra: abre tu piel con dos pares de cuchillas y usa tu sangre para producir sus huevos.
+¿Te ha mordido uno? Te leo 👇
+Suscríbete para más videos todos los días.
+Fuentes: Natural History Museum (Londres), Manual Veterinario Merck y UWM Field Station.
+#tabano #insectos #curiosidades #naturaleza
+
+## Si se derritiera todo el hielo
+Título: Si se derrite TODO el hielo, ¿tu ciudad queda bajo el agua? 🌊🧊 #shorts
+El mar subiría unos 70 metros: adiós a casi toda Cartagena y gran parte de Barranquilla. Tardaría miles de años, pero el mar ya está subiendo.
+¿Tu ciudad se salva? Escríbela 👇
+Suscríbete para más videos todos los días.
+Fuentes: USGS y National Geographic.
+#cartagena #barranquilla #colombia #curiosidades
+
+## El Chupacabras
+Título: La VERDAD detrás del Chupacabras 🐐🩸 #shorts
+Una leyenda que nació en Puerto Rico en 1995. ¿Qué eran en realidad los cuerpos que encontraron?
+¿Tú le creías? Te leo 👇
+Suscríbete para más videos todos los días.
+Es una leyenda y hay varias versiones. Fuentes: National Geographic, Live Science y Benjamin Radford.
+#chupacabras #leyendas #misterio #terror

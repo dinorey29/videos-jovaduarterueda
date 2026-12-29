@@ -58,3 +58,18 @@ Islas Diómedes: 21 horas de diferencia en invierno y 20 en verano. Fuentes: NAS
 Hay un hueco gigante dentro de la Gran Pirámide y nadie sabe para qué sirve 😳🔺 ¿Tú qué crees que es?
 Fuentes: ScanPyramids (Nature, 2017), Ministerio de Antigüedades de Egipto, Arab News y Egypt Independent.
 #egipto #piramides #misterio #curiosidades #parati
+
+## El tábano (tabano)
+Este insecto no te pica: te corta la piel 😳🪰 ¿Te ha mordido uno?
+Fuentes: Natural History Museum, Manual Veterinario Merck y UWM Field Station.
+#tabano #insectos #curiosidades #sabiasque #parati
+
+## Si se derritiera todo el hielo (hielo)
+Si se derrite todo el hielo del planeta, ¿tu ciudad queda bajo el agua? 🌊🧊 Escríbela 👇
+El mar subiría unos 70 metros, pero tardaría miles de años. Fuentes: USGS y National Geographic.
+#colombia #cartagena #barranquilla #curiosidades #parati
+
+## El Chupacabras (chupacabras)
+Decían que dejaba a tus animales sin una gota de sangre 🐐🩸 ¿Tú le creías?
+Es una leyenda y hay varias versiones. Fuentes: National Geographic, Live Science y Benjamin Radford.
+#chupacabras #leyendas #misterio #terror #parati
