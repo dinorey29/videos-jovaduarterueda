@@ -151,3 +151,11 @@ La leyenda del Silbón, el espanto de los Llanos de Colombia y Venezuela que car
 Suscríbete para más videos todos los días.
 Leyenda popular; cada pueblo la cuenta distinto. Fuentes: Las2orillas, Colombia.com, Música Llanera y Turismo Villavicencio.
 #elsilbon #leyendas #colombia #llanos #terror
+
+## El tilcayo
+Título: Este gatito rescatado NO era un gato de casa 😳🐆 #shorts
+Lo rescataron de cachorro en Bolivia y creían que era un tigrillo más. Su ADN mostró que era una especie nueva: el tilcayo.
+¿Qué nombre le pondrías tú? Te leo 👇
+Suscríbete para más videos todos los días.
+Los animales silvestres no son mascotas. Fuentes: Current Biology (2026), NBC News e Infobae.
+#gatos #bolivia #animales #curiosidades

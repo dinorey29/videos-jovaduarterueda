@@ -88,3 +88,8 @@ Lago de Maracaibo, Venezuela. Fuentes: NASA, Sociedad Meteorológica de EE. UU. 
 Si lo oyes cerca, está lejos. Si lo oyes lejos… ya está detrás de ti 😱🎶 ¿Abrirías la puerta?
 Leyenda popular; cada pueblo la cuenta distinto. Fuentes: Las2orillas, Colombia.com y Turismo Villavicencio.
 #elsilbon #leyendascolombianas #terror #llanos #parati
+
+## El tilcayo (tilcayo)
+Si adoptas a este gatito, te llevas una sorpresa: no es un gato de casa 😳🐆 ¿Qué nombre le pondrías?
+Es una especie nueva de Bolivia. Los animales silvestres no son mascotas. Fuentes: Current Biology, NBC News e Infobae.
+#tilcayo #gatos #bolivia #animales #parati
