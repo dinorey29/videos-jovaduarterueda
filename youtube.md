@@ -145,7 +145,7 @@ Fuentes: NASA, Sociedad Meteorológica de Estados Unidos (2016) y Smithsonian.
 #catatumbo #relampagos #venezuela #colombia
 
 ## El Silbón
-Título: Si oyes este silbido LEJOS, ya está detrás de ti 😱🎶 #shorts
+Título: Carga los huesos de su PADRE… y si silba LEJOS, está detrás de ti 💀🎶 El Silbón #shorts
 La leyenda del Silbón, el espanto de los Llanos de Colombia y Venezuela que carga un costal de huesos.
 ¿Tú abrirías la puerta para mirar? Te leo 👇
 Suscríbete para más videos todos los días.
