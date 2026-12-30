@@ -1,3 +1,4 @@
+import {SpaV} from './spa/Spa';
 import {TemuV} from './temu/Unboxing';
 import {PiramideV} from './Piramide';
 import {DiomedesV} from './Diomedes';
@@ -36,6 +37,7 @@ export const RemotionRoot: React.FC = () => {
       <PiramideV.Comp />
       <PatasolaV.Comp />
       <DiomedesV.Comp />
+      <SpaV />
     </>
   );
 };
