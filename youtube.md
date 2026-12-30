@@ -137,7 +137,7 @@ Fuentes: Oficina del Gobernador de Svalbard (citada por medios), IFLScience, Pol
 #svalbard #noruega #curiosidades #sabiasque
 
 ## El lugar con más relámpagos del mundo
-Título: Aquí hay TORMENTA casi todas las noches ⚡🌩️ #shorts
+Título: Si duermes en esta casa, caen RAYOS a tu alrededor ⚡😱 #shorts
 El lago de Maracaibo, en Venezuela, es el lugar con más relámpagos del mundo: unas 297 noches de tormenta al año, en promedio.
 ¿Tú dormirías una noche ahí? Te leo 👇
 Suscríbete para más videos todos los días.

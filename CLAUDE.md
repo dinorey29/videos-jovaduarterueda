@@ -102,3 +102,13 @@ Referencias: tiktok.com/@dateunshortxtra/video/7717727176979647752 (calamares, 5
 ## Videos de Temu
 - Antes de editar o publicar un video de Temu, leer `temu.md` (códigos, requisitos obligatorios y lo que falta). Sus reglas mandan en el orden del cierre.
 - Efectos y fondos de apoyo del usuario: ver `recursos.md` (qué se puede usar y qué no).
+
+## GANCHOS (pedido por el usuario el 30 dic 2026; manda en todo guion nuevo)
+- Datos propios: YouTube se frena entre 1.100 y 1.550 vistas sin importar el tema (primera prueba); TikTok pasó de 0 a 200-400 desde el 28 dic, con solo 7 a 10 s vistos en los cortos y 14 a 19 s en los de 80 s. Instagram: mejores Mohán 63, Tuvalu 56, Llorona 31, tábano 29. El problema es la retención.
+- Estudio de 46 cortos animados con más de 60 M de vistas (cleancapture.co.uk/animated-shorts-hook-study, leído solo en resumen): 43 de 46 ya se mueven en el primer segundo; 9 de 13 explicativos con voz abren con "Si..." o "Cuando..." y dicen "tú".
+- Primera frase: máximo unas 12 palabras, "Si / Cuando + tú + consecuencia fuerte". Nada de "¿sabías que", nombres de lugares ni preguntas suaves antes del golpe. Debe ser verdad: el video tiene que cumplir lo que promete.
+- Primer cuadro: la consecuencia ya pasando (no el fondo, no el personaje quieto) y sin cortar en los primeros 3 segundos si la acción sigue creciendo.
+- Segunda frase: abrir otra duda, no explicar. El nombre del lugar o animal va después del segundo 4.
+- Cortos de 25 a 35 s; leyendas de 55 a 70 s. Quitar toda frase que no agregue un dato o un susto.
+- Antes de crear, escribir 5 ganchos y elegir el más fuerte. Revisar los números cada lunes con Buffer (list_posts, includeMetrics) y repetir la forma que más se vea completa.
+- El calendario ya tiene ganchos nuevos en la columna F: comprobar el dato antes de usarlos.

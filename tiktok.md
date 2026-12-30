@@ -80,7 +80,7 @@ No es una ley: es que el suelo está siempre congelado. Fuentes: Gobernador de S
 #svalbard #noruega #curiosidades #sabiasque #parati
 
 ## El lugar con más relámpagos (relampagos)
-Si duermes aquí, casi todas las noches te despierta una tormenta ⚡ ¿Dormirías una noche ahí?
+Si duermes en esta casa, casi todas las noches caen rayos a tu alrededor ⚡ ¿Dormirías una noche ahí?
 Lago de Maracaibo, Venezuela. Fuentes: NASA, Sociedad Meteorológica de EE. UU. y Smithsonian.
 #catatumbo #relampagos #venezuela #colombia #parati
 
