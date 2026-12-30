@@ -73,3 +73,18 @@ El mar subiría unos 70 metros, pero tardaría miles de años. Fuentes: USGS y N
 Decían que dejaba a tus animales sin una gota de sangre 🐐🩸 ¿Tú le creías?
 Es una leyenda y hay varias versiones. Fuentes: National Geographic, Live Science y Benjamin Radford.
 #chupacabras #leyendas #misterio #terror #parati
+
+## ¿Prohibido nacer y morir? (svalbard)
+Dicen que en este pueblo tienes prohibido morirte 😳❄️ ¿Tú vivirías ahí?
+No es una ley: es que el suelo está siempre congelado. Fuentes: Gobernador de Svalbard (citado por medios), IFLScience y Polar Journal.
+#svalbard #noruega #curiosidades #sabiasque #parati
+
+## El lugar con más relámpagos (relampagos)
+Si duermes aquí, casi todas las noches te despierta una tormenta ⚡ ¿Dormirías una noche ahí?
+Lago de Maracaibo, Venezuela. Fuentes: NASA, Sociedad Meteorológica de EE. UU. y Smithsonian.
+#catatumbo #relampagos #venezuela #colombia #parati
+
+## El Silbón (silbon)
+Si lo oyes cerca, está lejos. Si lo oyes lejos… ya está detrás de ti 😱🎶 ¿Abrirías la puerta?
+Leyenda popular; cada pueblo la cuenta distinto. Fuentes: Las2orillas, Colombia.com y Turismo Villavicencio.
+#elsilbon #leyendascolombianas #terror #llanos #parati

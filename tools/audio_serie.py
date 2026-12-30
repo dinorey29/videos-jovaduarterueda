@@ -14,6 +14,9 @@ CF={'llorona':([[45,52,57,60],[41,48,53,57],[43,50,55,58],[40,47,52,56]],72,'mie
 'tabano':([[45,52,57,60],[43,50,55,58],[41,48,53,57],[44,52,56,59]],116,'accion',153,[(0,'insecto','motor'),(0,'corta','metal'),(1,'tábano','barrido'),(1,'hembra','golpe'),(2,'aterriza','caida'),(2,'abre','resorte'),(2,'cuchillas','cristal'),(3,'rompe','arena'),(3,'tijeras','clic'),(3,'vasos','latido'),(4,'saliva','gotas'),(4,'bebe','burbujas'),(4,'esponja','agua'),(5,'para','campana'),(5,'proteína','subida'),(5,'huevos','monedas'),(5,'macho','silbido'),(6,'te','campana')]),
 'hielo':([[50,57,62,65],[46,53,58,62],[48,55,60,64],[45,52,57,61]],104,'viaje',167,[(0,'derrite','cristal'),(0,'ciudad','golpe'),(1,'mar','olas'),(1,'edificio','subida'),(2,'colombia','barrido'),(2,'cartagena','chapuzon'),(2,'barranquilla','agua'),(3,'florida','viento'),(3,'londres','campana'),(3,'venecia','burbujas'),(4,'bogotá','resorte'),(4,'seiscientos','monedas'),(5,'miles','clic'),(5,'subiendo','hielo'),(6,'recuerda','campana')]),
 'chupacabras':([[45,52,57,60],[41,48,53,57],[44,50,56,59],[40,47,52,56]],78,'miedo',179,[(0,'monstruo','trueno'),(0,'gota','gotas'),(1,'chupacabras','golpe'),(1,'puerto','olas'),(2,'mujer','puerta'),(2,'púas','metal'),(2,'miedo','viento'),(3,'raro','campana'),(3,'película','clic'),(4,'cuerpos','pasos'),(4,'pruebas','cristal'),(4,'perros','palitos'),(4,'sarna','caida'),(5,'patasola','lamento'),(5,'huella','salto'),(6,'recuerda','campana')]),
+'svalbard':([[45,52,57,64],[41,48,57,60],[43,50,59,62],[40,47,55,59]],100,'viaje',191,[(0,'prohibido','golpe'),(0,'nacer','campana'),(1,'islas','barrido'),(1,'polo','viento'),(1,'desaparece','caida'),(2,'ley','pagina'),(2,'ataúd','madera'),(3,'congelado','hielo'),(3,'cuerpos','cristal'),(3,'empujando','subida'),(4,'cementerio','campana'),(4,'avión','motor'),(5,'hospital','clic'),(5,'embarazadas','latido'),(5,'parto','monedas'),(6,'recuerda','campana')]),
+'relampagos':([[50,57,62,65],[46,53,58,62],[48,55,60,64],[45,52,57,61]],118,'accion',203,[(0,'despierta','trueno'),(1,'lago','olas'),(1,'venezuela','barrido'),(1,'relámpagos','trueno'),(2,'espacio','subida'),(2,'trescientas','monedas'),(3,'viento','viento'),(3,'montañas','golpe'),(4,'sube','subida'),(4,'nubes','resorte'),(4,'cargadas','estatica'),(5,'navegantes','agua'),(5,'faro','campana'),(5,'catatumbo','trueno'),(5,'río','gotas'),(6,'recuerda','campana')]),
+'silbon':([[45,52,57,60],[43,50,55,59],[41,48,53,57],[40,47,52,56]],92,'llano',211,[(0,'silbido','notas'),(0,'detrás','golpe'),(1,'silbón','trueno'),(1,'colombia','barrido'),(2,'altísimo','subida'),(2,'costal','pasos'),(3,'costal','campana'),(3,'huesos','palitos'),(4,'consentido','monedas'),(4,'pelea','puerta'),(4,'mató','caida'),(5,'abuelo','latigo'),(5,'ají','fuego'),(5,'perro','ladrido'),(5,'maldijo','trueno'),(6,'sabana','viento'),(6,'do','notas'),(7,'borrachos','cristal'),(7,'tarde','buho'),(8,'puerta','madera'),(8,'huesos','palitos'),(9,'nada','clic'),(9,'nadie','viento'),(9,'falta','golpe'),(10,'ají','fuego'),(10,'ladrido','ladrido'),(11,'pueblo','pagina'),(12,'madremonte','lamento'),(12,'puerta','puerta'),(12,'recuerda','campana')]),
 'diomedes':([[48,55,60,64],[43,50,59,62],[45,52,57,60],[41,48,57,60]],108,'corto',129,[(0,'mañana','subida'),(0,'chiste','clic'),(1,'enfrente','barrido'),(1,'cuatro','monedas'),(2,'línea','metal'),(2,'veintiuna','palitos'),(3,'lunes','campana'),(3,'martes','campana'),(4,'congela','hielo'),(4,'puente','cristal'),(4,'prohibido','golpe'),(5,'militares','pasos'),(5,'ochenta','monedas'),(5,'futuro','subida'),(6,'te','campana')])}
 CH,BPM,EST,SEED,FX=CF[K];rng=np.random.default_rng(SEED)
 L=json.load(open(O+f'guion-{K}.json',encoding='utf8'));P=O+f'voz/{K}/';out=[];sc=[];f=0
@@ -89,6 +92,16 @@ for j in range(int(N/sr/(bt/2))):
         if lv>2: sh(at,.03 if e%2 else .012)
         if at<T3 and e in(2,6):
             for q in range(3): tn(at+q*.055,4300,4300,.04,.012,8)
+    elif EST=='llano':  # arpa llanera en menor con maracas; se queda casi sola cuando cuenta los huesos
+        T0=sc[1]['from_']/FPS;T1=sc[4]['from_']/FPS;T2=sc[6]['from_']/FPS;T3=sc[8]['from_']/FPS;T4=sc[10]['from_']/FPS;lv=1 if at<T0 else 3 if at<T1 else 2 if at<T2 else 3 if at<T3 else 1 if at<T4 else 2
+        if lv==1:
+            if e in(0,4): drum(at,.16 if e==0 else .09,46,9)
+            if e in(2,6): pl(at,c[[3,2][e//4]]+24,.04,1.6,2.4)
+        else:
+            for q in(0,1): pl(at+q*bt/4,c[[0,2,3,1,3,2,1,3][(e+q*3)%8]]+(12 if q else 24),.04,.7,6)
+            if e in(0,3,6): pl(at,c[[0,2,1][e//3]]-12,.1,.5,7)
+            if lv>2: [sh(at+q*bt/4,.03 if q==0 else .017) for q in(0,1)]
+            if lv>2 and e in(0,4): drum(at,.15,56,14)
     elif EST=='corto':  # videos cortos: pulso alegre que crece hasta el final
         lv=1 if at<sc[2]['from_']/FPS else 2 if at<sc[4]['from_']/FPS else 3
         pl(at,c[[0,2,3,1,2,3,1,2][e]]+12,.05,.45,10)
@@ -103,7 +116,7 @@ for j in range(int(N/sr/(bt/2))):
     else:
         pl(at,c[[0,1,2,3,2,3,1,2][e]]+12,.045,1.3,3)
         if e==0: drum(at,.15,42,7)
-SF={'salto':lambda a:[(drum(a+k*.43,.4,60,10),ns(a+k*.43,.12,1500,lambda x:np.exp(-6*x),.14)) for k in range(4)],'olas':lambda a:ns(a,3.2,1100,lambda x:np.sin(np.pi*x)**2,.16,120),'arena':lambda a:[ns(a+k*.27,.24,5200,lambda x:np.sin(np.pi*x),.12,1200) for k in range(3)],'resorte':lambda a:[tn(a+k*.11,210+30*(k%2),330-20*k,.12,.09,9) for k in range(6)],'mordida':lambda a:[ns(a+k*.2,.08,2600,lambda x:np.exp(-6*x),.26,200) for k in range(3)],'latido':lambda a:[drum(a+k*.55+j,.32,58,11) for k in range(3) for j in(0,.17)],'cristal':lambda a:[tn(a+k*.133,h,h,.5,.05,9) for k,h in enumerate([1180,1320,1480,1760])],
+SF={'notas':lambda a:[tn(a+k*.26,2*h,2*h*1.01,.3,.06,1.2,.6) for k,h in enumerate([523,587,659,698,784,880,988])],'ladrido':lambda a:[(tn(a+k,430,210,.16,.2,5),ns(a+k,.13,1500,lambda x:np.exp(-5*x),.18,250)) for k in(0,.24,.7)],'salto':lambda a:[(drum(a+k*.43,.4,60,10),ns(a+k*.43,.12,1500,lambda x:np.exp(-6*x),.14)) for k in range(4)],'olas':lambda a:ns(a,3.2,1100,lambda x:np.sin(np.pi*x)**2,.16,120),'arena':lambda a:[ns(a+k*.27,.24,5200,lambda x:np.sin(np.pi*x),.12,1200) for k in range(3)],'resorte':lambda a:[tn(a+k*.11,210+30*(k%2),330-20*k,.12,.09,9) for k in range(6)],'mordida':lambda a:[ns(a+k*.2,.08,2600,lambda x:np.exp(-6*x),.26,200) for k in range(3)],'latido':lambda a:[drum(a+k*.55+j,.32,58,11) for k in range(3) for j in(0,.17)],'cristal':lambda a:[tn(a+k*.133,h,h,.5,.05,9) for k,h in enumerate([1180,1320,1480,1760])],
 'lamento':lambda a:(tn(a,620,410,1.7,.05,1,1.6),tn(a+.05,930,615,1.6,.02,1.2,1.6)),'trueno':lambda a:ns(a,2.2,170,lambda x:np.exp(-3*x),.4),
 'agua':lambda a:ns(a,1.6,900,lambda x:np.sin(np.pi*x)**2,.2),'pasos':lambda a:[ns(a+k*.42,.12,700,lambda x:np.exp(-6*x),.2) for k in range(4)],
 'gotas':lambda a:[tn(a+k*.19,900+230*(k%3),1700,.08,.06,30) for k in range(5)],'campana':lambda a:[tn(a,h,h,1.8,.035,2.4) for h in(660,1320,1788)],

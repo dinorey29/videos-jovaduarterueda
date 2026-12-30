@@ -127,3 +127,27 @@ Las islas Diómedes: una es de Estados Unidos y la otra de Rusia. Las separan un
 Suscríbete para más videos todos los días.
 Fuentes: NASA Earth Observatory y USGS.
 #geografia #islas #curiosidades #sabiasque
+
+## ¿Está prohibido nacer y morir en esta isla?
+Título: En este pueblo está PROHIBIDO morirse… ¿es verdad? 😳❄️ #shorts
+Longyearbyen, en Svalbard (Noruega): no hay una ley contra morir, pero desde 1950 no se entierran ataúdes. Te cuento por qué.
+¿Tú vivirías ahí? Te leo 👇
+Suscríbete para más videos todos los días.
+Fuentes: Oficina del Gobernador de Svalbard (citada por medios), IFLScience, Polar Journal y The Norway Guide.
+#svalbard #noruega #curiosidades #sabiasque
+
+## El lugar con más relámpagos del mundo
+Título: Aquí hay TORMENTA casi todas las noches ⚡🌩️ #shorts
+El lago de Maracaibo, en Venezuela, es el lugar con más relámpagos del mundo: unas 297 noches de tormenta al año, en promedio.
+¿Tú dormirías una noche ahí? Te leo 👇
+Suscríbete para más videos todos los días.
+Fuentes: NASA, Sociedad Meteorológica de Estados Unidos (2016) y Smithsonian.
+#catatumbo #relampagos #venezuela #colombia
+
+## El Silbón
+Título: Si oyes este silbido LEJOS, ya está detrás de ti 😱🎶 #shorts
+La leyenda del Silbón, el espanto de los Llanos de Colombia y Venezuela que carga un costal de huesos.
+¿Tú abrirías la puerta para mirar? Te leo 👇
+Suscríbete para más videos todos los días.
+Leyenda popular; cada pueblo la cuenta distinto. Fuentes: Las2orillas, Colombia.com, Música Llanera y Turismo Villavicencio.
+#elsilbon #leyendas #colombia #llanos #terror

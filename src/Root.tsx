@@ -16,6 +16,9 @@ import { PruebaLuz } from "./PruebaLuz";
 import { TabanoV } from "./Tabano";
 import { HieloV } from "./Hielo";
 import { ChupacabrasV } from "./Chupacabras";
+import { SvalbardV } from "./Svalbard";
+import { RelampagosV } from "./Relampagos";
+import { SilbonV } from "./Silbon";
 import { RanaV } from "./Rana";
 
 export const RemotionRoot: React.FC = () => {
@@ -40,6 +43,9 @@ export const RemotionRoot: React.FC = () => {
       <TabanoV.Comp />
       <HieloV.Comp />
       <ChupacabrasV.Comp />
+      <SvalbardV.Comp />
+      <RelampagosV.Comp />
+      <SilbonV.Comp />
     </>
   );
 };
