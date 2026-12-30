@@ -22,7 +22,7 @@ CH,BPM,EST,SEED,FX=CF[K];rng=np.random.default_rng(SEED)
 L=json.load(open(O+f'guion-{K}.json',encoding='utf8'));P=O+f'voz/{K}/';out=[];sc=[];f=0
 TT=json.load(open(P+'tiempos.json')) if os.path.exists(P+'tiempos.json') else None
 for i,t in enumerate(L):
-    w=t.split();gap=1.5 if i==len(L)-1 else (.6 if EST=='miedo' else .4)
+    w=t.split();gap=1.2 if i==len(L)-1 else (.45 if EST=='miedo' else .26)
     if TT:
         a,_=sf.read(P+f'voz{i}.wav');nz=np.where(abs(a)>.01)[0];z=nz[0]/sr;a=a[nz[0]:nz[-1]+1];a=a/np.sqrt(np.mean(a**2))*.13;s=np.maximum(np.array(TT[i])-z,0)*FPS
     else: a=np.zeros(int(sr*.36*len(w)));s=np.arange(len(w))*.36*FPS
