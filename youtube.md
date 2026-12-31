@@ -159,3 +159,35 @@ Lo rescataron de cachorro en Bolivia y creían que era un tigrillo más. Su ADN 
 Suscríbete para más videos todos los días.
 Los animales silvestres no son mascotas. Fuentes: Current Biology (2026), NBC News e Infobae.
 #gatos #bolivia #animales #curiosidades
+
+## La jirafa
+Título: Si tuvieras este cuello, te DESMAYARÍAS al tomar agua 🦒😵 #shorts
+El corazón de la jirafa empuja la sangre con casi el doble de presión que el tuyo. ¿Por qué no se desmaya al agacharse?
+¿Tú aguantarías un día con ese cuello? Te leo 👇
+Suscríbete para más videos todos los días.
+Fuentes: Annual Review of Physiology, Knowable Magazine y Smithsonian.
+#jirafa #animales #curiosidades #ciencia
+
+## Latinoamérica, un solo país
+Título: ¿Y si toda LATINOAMÉRICA fuera UN SOLO país? 🌎🔥 #shorts
+Sería el país más grande del mundo, con más de 600 millones de personas. Bolívar ya lo soñó en 1815.
+¿Qué ciudad sería la capital? Te leo 👇
+Suscríbete para más videos todos los días.
+Cifras aproximadas. Fuentes: ONU, Banco Mundial, FIFA y la Carta de Jamaica (1815).
+#latinoamerica #colombia #mexico #argentina
+
+## La Madremonte
+Título: Si vuelves siempre al MISMO ÁRBOL… ella no te deja salir 🌿👁️ La Madremonte #shorts
+La leyenda de la Madremonte, la dueña de los bosques de Colombia: mitad mujer y mitad monte.
+¿Tú entrarías al monte esta noche? Te leo 👇
+Suscríbete para más videos todos los días.
+Leyenda popular; en cada región la cuentan distinto. Fuentes: Radio Nacional de Colombia, El Oriente, Cultura Genial y Canal Trece.
+#madremonte #leyendas #colombia #terror
+
+## Año nuevo
+Título: En esta isla YA ES 2027 (y aquí todavía no) 🎆🏝️ #shorts
+Kiritimati recibe el año nuevo a las 5 de la mañana del 31 de diciembre, hora de Colombia. Y hay un lugar que lo recibe 25 horas después.
+¿A quién le vas a dar el primer abrazo? Te leo 👇
+Suscríbete para más videos todos los días.
+Fuentes: Time and Date, EarthSky y Al Jazeera.
+#añonuevo #feliz2027 #curiosidades #findeaño

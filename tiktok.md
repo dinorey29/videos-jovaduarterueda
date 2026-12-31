@@ -93,3 +93,23 @@ Leyenda popular; cada pueblo la cuenta distinto. Fuentes: Las2orillas, Colombia.
 Si adoptas a este gatito, te llevas una sorpresa: no es un gato de casa 😳🐆 ¿Qué nombre le pondrías?
 Es una especie nueva de Bolivia. Los animales silvestres no son mascotas. Fuentes: Current Biology, NBC News e Infobae.
 #tilcayo #gatos #bolivia #animales #parati
+
+## La jirafa (jirafa)
+Si tuvieras el cuello de una jirafa, podrías desmayarte con solo tomar agua 🦒😵 ¿Aguantarías un día?
+Fuentes: Annual Review of Physiology, Knowable Magazine y Smithsonian.
+#jirafa #animales #curiosidades #sabiasque #parati
+
+## Latinoamérica, un solo país (latino)
+Si toda Latinoamérica fuera un solo país, el tuyo sería el más grande del mundo 🌎🔥 ¿Qué ciudad sería la capital?
+Cifras aproximadas. Fuentes: ONU, Banco Mundial, FIFA y la Carta de Jamaica (1815).
+#latinoamerica #colombia #mexico #argentina #parati
+
+## La Madremonte (madremonte)
+Si vuelves siempre al mismo árbol, no estás perdido… alguien no te deja salir 🌿👁️ ¿Entrarías al monte esta noche?
+Leyenda popular; en cada región la cuentan distinto. Fuentes: Radio Nacional de Colombia, El Oriente y Cultura Genial.
+#madremonte #leyendascolombianas #terror #colombia #parati
+
+## Año nuevo (anonuevo)
+Si esta noche esperas las doce, vas tarde: en esta isla ya es 2027 🎆🏝️ ¿A quién le darás el primer abrazo?
+Fuentes: Time and Date, EarthSky y Al Jazeera.
+#añonuevo #feliz2027 #findeaño #curiosidades #parati
