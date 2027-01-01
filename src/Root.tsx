@@ -22,6 +22,9 @@ import { SilbonV } from "./Silbon";
 import { JirafaV } from "./Jirafa";
 import { LatinoV } from "./Latino";
 import { AnonuevoV } from "./Anonuevo";
+import { AjoloteV } from "./Ajolote";
+import { BermudasV } from "./Bermudas";
+import { CaimanV } from "./Caiman";
 import { MadremonteV } from "./Madremonte";
 import { TilcayoV } from "./Tilcayo";
 import { RanaV } from "./Rana";
@@ -55,6 +58,9 @@ export const RemotionRoot: React.FC = () => {
       <LatinoV.Comp />
       <AnonuevoV.Comp />
       <MadremonteV.Comp />
+      <CaimanV.Comp />
+      <BermudasV.Comp />
+      <AjoloteV.Comp />
       <TilcayoV.Comp />
     </>
   );

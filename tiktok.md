@@ -113,3 +113,18 @@ Leyenda popular; en cada región la cuentan distinto. Fuentes: Radio Nacional de
 Si esta noche esperas las doce, vas tarde: en esta isla ya es 2027 🎆🏝️ ¿A quién le darás el primer abrazo?
 Fuentes: Time and Date, EarthSky y Al Jazeera.
 #añonuevo #feliz2027 #findeaño #curiosidades #parati
+
+## El ajolote (ajolote)
+Si pierdes un dedo, no vuelve. A este animal le crece la pata entera 😳 ¿Qué parte tuya recuperarías?
+Fuentes: Nature (2025), Smithsonian, National Geographic y UNAM.
+#ajolote #animales #mexico #curiosidades #parati
+
+## Triángulo de las Bermudas (bermudas)
+Si tu avión cruza este triángulo, dicen que nadie vuelve a verte ✈️🔺 ¿Volarías por encima?
+Fuentes: NOAA e Historia Naval de Estados Unidos.
+#triangulodelasbermudas #misterio #curiosidades #aviones #parati
+
+## El Hombre Caimán (caiman)
+Si espías a alguien en este río, podrías terminar así 🐊😱 ¿Perdonarías a ese amigo?
+Leyenda popular; hay varias versiones. Fuentes: Radio Nacional de Colombia, Las2orillas y El Espectador.
+#hombrecaiman #leyendascolombianas #terror #colombia #parati

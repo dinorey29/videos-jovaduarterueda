@@ -191,3 +191,27 @@ Kiritimati recibe el año nuevo a las 5 de la mañana del 31 de diciembre, hora 
 Suscríbete para más videos todos los días.
 Fuentes: Time and Date, EarthSky y Al Jazeera.
 #añonuevo #feliz2027 #curiosidades #findeaño
+
+## El ajolote
+Título: Si pierdes un dedo NO VUELVE… a él le crece la PATA ENTERA 😳 #shorts
+El ajolote reconstruye su pata con huesos, músculos, nervios y dedos. También repara partes del corazón, la médula y el cerebro.
+Si pudieras recuperar algo de tu cuerpo, ¿qué sería? Te leo 👇
+Suscríbete para más videos todos los días.
+Fuentes: Nature (2025), Smithsonian, National Geographic y censos de la UNAM.
+#ajolote #animales #curiosidades #mexico
+
+## Triángulo de las Bermudas
+Título: Si tu avión cruza este TRIÁNGULO… dicen que NADIE vuelve a verte ✈️🔺 #shorts
+Cinco aviones se perdieron aquí en 1945, y también el que salió a buscarlos. Esto es lo que dicen los expertos.
+¿Tú volarías por encima? Te leo 👇
+Suscríbete para más videos todos los días.
+Fuentes: NOAA y Comando de Historia Naval de Estados Unidos.
+#triangulodelasbermudas #misterio #curiosidades #historia
+
+## El Hombre Caimán
+Título: Si ESPÍAS en este río… terminas ASÍ 🐊😱 El Hombre Caimán #shorts
+La leyenda de Plato, Magdalena: un pescador, dos frascos y un amigo que lo arruinó todo.
+¿Tú perdonarías a ese amigo? Te leo 👇
+Suscríbete para más videos todos los días.
+Leyenda popular; hay varias versiones. Fuentes: Radio Nacional de Colombia, Las2orillas, El Espectador y El Heraldo.
+#hombrecaiman #leyendas #colombia #terror
